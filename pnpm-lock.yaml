@@ -60,7 +60,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vike-react-apollo:
         specifier: 0.1.9
@@ -96,7 +96,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vite:
         specifier: ^7.3.0
@@ -117,7 +117,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vite:
         specifier: ^7.3.0
@@ -150,7 +150,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vike-react-query:
         specifier: 0.1.14
@@ -189,7 +189,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vike-react-redux:
         specifier: 0.1.4
@@ -234,7 +234,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vike-react-sentry:
         specifier: 0.2.0
@@ -270,7 +270,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vike-react-zustand:
         specifier: 0.1.11
@@ -343,7 +343,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -392,7 +392,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -422,7 +422,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -474,7 +474,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -511,7 +511,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -551,7 +551,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -578,7 +578,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -608,7 +608,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -657,7 +657,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
@@ -699,7 +699,7 @@ importers:
         specifier: ^0.4.271
         version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
-        specifier: 0.6.32
+        specifier: 0.6.33
         version: link:../../packages/vike-react
       vike-react-sentry:
         specifier: 0.2.0

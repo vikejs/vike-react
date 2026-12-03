@@ -6,7 +6,10 @@
 * scope `getPageContext()` in `+onAfterRenderClient` to its synchronous code (vikejs/vike[#3759](https://github.com/vikejs/vike-react/issues/3759)) ([#248](https://github.com/vikejs/vike-react/issues/248)) ([63bf285](https://github.com/vikejs/vike-react/commit/63bf2853042c97d7a548c1c3054810d3e7143915))
 
 
-### BREAKING CHANGES
+### MINOR BREAKING CHANGES
+
+> [!NOTE]
+> We recommend ignoring `MINOR BREAKING CHANGES` unless this version breaks your app, see [Vike Versioning](https://vike.dev/versioning).
 
 * Update Vike to `0.4.271` or above.
 

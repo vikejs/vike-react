@@ -36,7 +36,7 @@
   "peerDependencies": {
     "react": ">=19",
     "react-dom": ">=19",
-    "vike": ">=0.4.250"
+    "vike": ">=0.4.271"
   },
   "scripts": {
     "dev": "tsc --watch",
@@ -54,7 +54,7 @@
     "react-dom": "^19.2.1",
     "rimraf": "^5.0.5",
     "typescript": "^7.0.2",
-    "vike": "^0.4.259",
+    "vike": "^0.4.271",
     "vite": "^7.3.0"
   },
   "typesVersions": {

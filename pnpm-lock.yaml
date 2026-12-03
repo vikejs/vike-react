@@ -57,8 +57,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -93,8 +93,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -114,8 +114,8 @@ importers:
         specifier: ^19.2.1
         version: 19.2.1(react@19.2.1)
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -147,8 +147,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -186,8 +186,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -231,8 +231,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -267,8 +267,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -313,8 +313,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vite:
         specifier: ^7.3.0
         version: 7.3.0(@types/node@24.0.8)
@@ -340,8 +340,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -389,8 +389,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -419,8 +419,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -471,8 +471,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -508,8 +508,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -548,8 +548,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -575,8 +575,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -605,8 +605,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -654,8 +654,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../vike-react
@@ -696,8 +696,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
-        specifier: ^0.4.259
-        version: 0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
+        specifier: ^0.4.271
+        version: 0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
       vike-react:
         specifier: 0.6.32
         version: link:../../packages/vike-react
@@ -924,17 +924,20 @@ packages:
   '@brillout/import@0.2.6':
     resolution: {integrity: sha512-1GUTmADc8trUC1YSW2lp9r6PmwluMoEyHajnE1kxVdbKGD0wJOlq/DvTWMUqLtBDCnQR+n//qgMtz6HwA/lotA==}
 
-  '@brillout/json-serializer@0.5.23':
-    resolution: {integrity: sha512-nM7okvu4UaoxYshKB+903s3/UpIBdkJl++iDT3gOLnHaSqY6HbhAXTsUTxrroAAcIt6RKQfShaKjCBlzR2A1Gg==}
-
   '@brillout/json-serializer@0.5.25':
     resolution: {integrity: sha512-/Ahv1XIHAYyROWfyOQZxbxmkvM3ef3aMPPzEC0EfkyZUFb88y/nFFwCFvYUjE20MGoF8/9Z1jIy7ihkpkE+maw==}
+
+  '@brillout/json-serializer@0.5.27':
+    resolution: {integrity: sha512-D+Pc40tS6mme3dtlQzOD+nqP+yAWHQ+KX7gcJJ3DRs02pbqBh/6FBk/OWkLuNyaI0rgedh4KYla/xCSg0jArEw==}
 
   '@brillout/part-regex@0.1.4':
     resolution: {integrity: sha512-PQy5LfRmIueEfGwhvMedsnj6KulDfxlfvUaTsUchBqA7nTge4C7taG/V6np2uCHVxxE4+cSmwM4COn9aNcMn7g==}
 
   '@brillout/picocolors@1.0.30':
     resolution: {integrity: sha512-xJjdgyN1H0qh2nB2xlzazIipiDixuUd9oD5msh/Qv5bXJG9j8MSD/m4lREt6Z10ej6FF31b8vB4tdT7lDUbiyA==}
+
+  '@brillout/picocolors@1.0.31':
+    resolution: {integrity: sha512-xFCPBefU/AevF8XkwXSd/jIHA0fWw+mZ/gd5x2WOc5ysG7keHnU8m0gwY2Bvq5lvTyjwT4tiyow6fnMoYdmSqw==}
 
   '@brillout/release-me@0.5.12':
     resolution: {integrity: sha512-7KOyQ+55xiFG2rtuyA52ZKBamG3D+dGVYPO5soddKJT57AAN3WcNQsstzuUYLu3Ia/EGSRlCdrTt4Pz5JsWUgQ==}
@@ -952,6 +955,9 @@ packages:
 
   '@brillout/vite-plugin-server-entry@0.7.18':
     resolution: {integrity: sha512-j3neG+vaIZ2AbP2/vGgaIyJwrFIxlK3xd3Ey2EGBswCvAGeI4QSSfXGbb7R3b3H8223PgTTsWOZuZH0Y8Ope2w==}
+
+  '@brillout/vite-plugin-server-entry@0.7.24':
+    resolution: {integrity: sha512-n2kylnpZ8xPUS4OwWes1B5lk6XxeUKYg/ZC2rGMkUT/1WHrRuVKSWzxhOT3+wYWPxofttt65yn/p8wmRLi8N+Q==}
 
   '@chakra-ui/react@3.13.0':
     resolution: {integrity: sha512-HqFXuVhiQCftQT5+/9F6w0aZufHgvaSr7jJoMP+BUxihF6uaSSW2YHy2eKK4a5SWNLMOnZHYQbUUrC3WSGcYxg==}
@@ -1396,6 +1402,9 @@ packages:
   '@jridgewell/sourcemap-codec@1.5.5':
     resolution: {integrity: sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==}
 
+  '@jridgewell/sourcemap-codec@1.6.0':
+    resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
+
   '@jridgewell/trace-mapping@0.3.30':
     resolution: {integrity: sha512-GQ7Nw5G2lTu/BtHTKfXhKHok2WGetd4XYcVKGx00SjAk8GMwgJM3zr6zORiPGuOE+/vkc90KtTosSSvaCjKb2Q==}
 
@@ -1575,6 +1584,9 @@ packages:
   '@oxc-project/types@0.152.0':
     resolution: {integrity: sha512-oM/5rLBm2tPkg0iBgkH/FOeR3PCDpY19GTgAZjMFM8h9WI9VW7cLgzp6nwtarYKmovavIQZ+Fe/RKX/8C8O/Rw==}
 
+  '@oxc-project/types@0.161.0':
+    resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
+
   '@pandacss/is-valid-prop@0.41.0':
     resolution: {integrity: sha512-BE6h6CsJk14ugIRrsazJtN3fcg+KDFRat1Bs93YFKH6jd4DOb1yUyVvC70jKqPVvg70zEcV8acZ7VdcU5TLu+w==}
 
@@ -1651,8 +1663,106 @@ packages:
       react-redux:
         optional: true
 
+  '@rolldown/binding-android-arm-eabi@1.4.0':
+    resolution: {integrity: sha512-XvouOmCwiV6erLhn4u3gtzT3RE/tXmtG+0HS4r7t1sbUmSLzK4ZUsi8/dexfb/jGEgmjdh+9vWjsOz6pjpHw0Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [android]
+
+  '@rolldown/binding-android-arm64@1.4.0':
+    resolution: {integrity: sha512-Yp+iVZ3jPyljcLjH+0uJvcWZ4Gn92+hSoWyEJ76YL7LlPT1D5jxIdhi7tFdAJcszVVHn0bE3XnjWtoeMrQnGjA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [android]
+
+  '@rolldown/binding-darwin-arm64@1.4.0':
+    resolution: {integrity: sha512-vROGxLbehwpEJznzoVmAt6unArrRCBVTXAaBnldxHCASDhenMULoPjqZzkWwnQ3/20C/pERj/adTTr9PQynl6w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rolldown/binding-darwin-x64@1.4.0':
+    resolution: {integrity: sha512-A12NhHpNYUBQn6zyQ3Di58VvGdcJID2Knd0+fjOiEA9AnOYl/A4D61skc/J/2DNU4XUB6v59ALhuJQwPUFxXXw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rolldown/binding-freebsd-x64@1.4.0':
+    resolution: {integrity: sha512-JQEGbCIyh3JiOZwWd4R4AJUSo0g6f4jdsJIkgFizVqw/57rc8j4a3VAw8gJUehSXTH0ZDPSUJWTvuexqZj63lQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@rolldown/binding-linux-arm-gnueabihf@1.4.0':
+    resolution: {integrity: sha512-uIqIOaVL+fXepn9456vCfc6kd1Vej9juCiQHP55tifjtKOvl6k4zVTeEUNcJUHXCSSmDgcTuvMtQU8o9SaDQrQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@rolldown/binding-linux-arm64-gnu@1.4.0':
+    resolution: {integrity: sha512-OLLIjbthXdV25tvt0t/Jg1lOQb3BIIBRd3FwBpIR8w5pLJW5RkWwEEU6izcmh8kTBFOz79MKukqNrt5BNuYLCw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+
+  '@rolldown/binding-linux-arm64-musl@1.4.0':
+    resolution: {integrity: sha512-m82cq/8eVjEwNHiqY50PWlMUH7H41PJVuj4B5i6oHjRLvst5uelqfE4ssd+pOcRW0bFn4cyzZ50gXimZghlwSg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+
+  '@rolldown/binding-linux-ppc64-gnu@1.4.0':
+    resolution: {integrity: sha512-PE0c4F0YSFEu8Ce0QnCoI63gtFQqT2WrJM2PGN3lcR0iXL6CNLMx9h2NrGf4nOWurIvjKBUx8SJ0ol11jNvj+Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@rolldown/binding-linux-s390x-gnu@1.4.0':
+    resolution: {integrity: sha512-dZdyz6Jopus+HPoGUnFu+y2zJoBdueWw+WV1B3nOaKi//sUnxp6gjLNYlb/srfPnFR/aSX4n3JbdhclzZgDRDA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [s390x]
+    os: [linux]
+
+  '@rolldown/binding-linux-x64-gnu@1.4.0':
+    resolution: {integrity: sha512-ORhO42q6+vHmpu9jns2WB3WoBYGLJLJYqtFJLRow0J+WqdGls0W6WTfYIPS6U0/j4JRzkcdH/KEAi1Pa83mcjQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+
+  '@rolldown/binding-linux-x64-musl@1.4.0':
+    resolution: {integrity: sha512-7vfFdVAExGFf2Kh9RDJKtID/M/p/BDohXjWXHonANmFu+cPgYqpTFjsm7KgBkKnBo1LYcz4yTn1QISl+W9GGzw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+
+  '@rolldown/binding-openharmony-arm64@1.4.0':
+    resolution: {integrity: sha512-xR9cPk5OrPYlvVfbnI9VdomeeGweeuVAlcZ+KepplkhRkmG3+ySWW7tAvdPCfH0qXprZUSYUrK5zeGH8/YsyEw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@rolldown/binding-wasm32-wasi@1.4.0':
+    resolution: {integrity: sha512-Bi7qc/VJz4duyeXTJ1nI0HO/D+maonNcInrCFx3llXWWVJvZWRWpWUPNnGcdmf9X+cZtX0vJaFWC7dVUKFGpvw==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
+    cpu: [wasm32]
+
+  '@rolldown/binding-win32-arm64-msvc@1.4.0':
+    resolution: {integrity: sha512-/MMbq8Mi+juPmbS28EBuGF9ehP3iN2ExyxuZFae8msWHV0bOsxGD4/9GS/awOTy351CakTPUMBWRHFXdKYjFgw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rolldown/binding-win32-x64-msvc@1.4.0':
+    resolution: {integrity: sha512-5o9rlhYacTJjg6lmW/FxDNzVUhXja0OIsEZ0eexT5aauCaFlWu4bv5zCt2ZcXq3Wq2C6RWSEHjBemldmwIOj4A==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [win32]
+
   '@rolldown/pluginutils@1.0.0-beta.47':
     resolution: {integrity: sha512-8QagwMH3kNCuzD8EWL8R2YPW5e4OrHNSAHRFDdmFqEwEaD/KcNKjVoumo+gP2vW5eKB2UPbM6vTYiGZX0ixLnw==}
+
+  '@rolldown/pluginutils@1.1.1':
+    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
   '@rollup/rollup-android-arm-eabi@4.46.2':
     resolution: {integrity: sha512-Zj3Hl6sN34xJtMv7Anwb5Gu01yujyE/cLBDB2gnHTAHaWS1Z38L7kuSG+oAh0giZMqG060f/YBStXtMH6FvPMA==}
@@ -2175,46 +2285,47 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@universal-deploy/netlify@0.2.2':
-    resolution: {integrity: sha512-10JY+1z0aun66IegHhVdOBTgXioI0+hgA0IVc0zgZvm2C7g2eQWpv48wtqCZZsXyUxajKcIlxiYxIuhuRIdfrQ==}
+  '@universal-deploy/netlify@0.2.5':
+    resolution: {integrity: sha512-EA8zY9iU9B2Cdzi38hK+G1aEabQpt7JsNWNUBihi++/mLhyadCixkF3ujVnF9dUEsYZdQZfiEFRX6lsdXgjllw==}
     peerDependencies:
       vite: '>=7.1'
 
-  '@universal-deploy/node@0.1.6':
-    resolution: {integrity: sha512-VcYUNiE596Mbm0fCX1TWK6fAXgJgOz4Msa+PORxZCPZrTLw+qDABeE031XWSfQ8bAF9d/DXtGywIA/RAi8oCXg==}
+  '@universal-deploy/node@0.1.15':
+    resolution: {integrity: sha512-WzE4yuiktcHDHTQphprJOV4T9wf2r5Bp0CcL+Rn//JkS0tiqGW7CgeEbvs6EYXyksw0mNrTzsICb1FvbzcD6BQ==}
     peerDependencies:
       vite: '>=7.1'
     peerDependenciesMeta:
       vite:
         optional: true
 
-  '@universal-deploy/store@0.2.1':
-    resolution: {integrity: sha512-9CYaStacvufXAaVmaf8dxEVptqpcX5m9+vz1PIlN4gjYKlXfOdbZTuhv2xLwp3mj4jBR2/8VYdF5Vviw9cBYEA==}
+  '@universal-deploy/store@0.3.0':
+    resolution: {integrity: sha512-LMU9X8ReJHv8zonj/Xb3e+/8CwtGCXF8FXOXFkR2QnHLXw3dBN7CUR4wppJtNodpyLau2F6AL5CMGatndqdv8Q==}
     peerDependencies:
       srvx: '*'
     peerDependenciesMeta:
       srvx:
         optional: true
 
-  '@universal-deploy/vite@0.1.9':
-    resolution: {integrity: sha512-wKf9aP/3OJwr08JmWMa4ot69L+tA/61VzhqE1uh/YqXXl8HXugQPF11RcOIQRCgpRLvO2QDLLNNJ7K1LLxLu1A==}
+  '@universal-deploy/vite@0.2.3':
+    resolution: {integrity: sha512-t84tQdNSQjkgbnBeygva18rgMvBe5Obfh4gGXnaah8kcqsEXu/K0WBd2Zu4uaOjQ7VNRSbzSuyo2zYLyPZgSPg==}
     peerDependencies:
       vite: '>=7.1'
     peerDependenciesMeta:
       vite:
         optional: true
 
-  '@universal-middleware/core@0.4.17':
-    resolution: {integrity: sha512-q+/nXW9DQ94RtmlghC57DhwEvjrqxX57EtU40iaM3U+eYTKc+FVnEdlpdrYX8kCAdEU7zVBLBlFgJre+VrXoUg==}
+  '@universal-middleware/core@0.7.2':
+    resolution: {integrity: sha512-MFcAC/EzmgzkBZy+CK5I/ViKWHGLC048BHcm9KxTrAUy3czwRY2/oquNZrwvUGBiJLN+PjzoeIMQfYSub+Vefg==}
+    engines: {node: '>=22'}
     peerDependencies:
-      '@cloudflare/workers-types': ^4.20260302.0
+      '@cloudflare/workers-types': ^4 || ^5
       '@hattip/core': ^0.0.49
       '@types/express': ^4 || ^5
-      '@webroute/route': ^0.8.0
-      elysia: ^1.4.25
-      fastify: ^5.7.4
-      h3: ^1.15.5
-      hono: ^4.11.9
+      '@webroute/route': ^0.8
+      elysia: ^1
+      fastify: ^5
+      h3: ^1 || ^2
+      hono: ^4
       srvx: '>=0.8'
     peerDependenciesMeta:
       '@cloudflare/workers-types':
@@ -2236,11 +2347,13 @@ packages:
       srvx:
         optional: true
 
-  '@universal-middleware/express@0.4.26':
-    resolution: {integrity: sha512-zPtCWn4/kObx+Rd7UMpqjb1VP9qDzJEeb/oeN96nZv2b+wHvF9KKck9tftziuzeUYazjYrQ+Ug+aKVC6C7ndUw==}
+  '@universal-middleware/express@0.6.2':
+    resolution: {integrity: sha512-5HwWZmuK+5/POyA4SRLGC6enGJyCPExEkS4EBFaJdCgRWL3krR75TlMmU0b4kD/ZFsKjApMyCsXq9PhEWFoT3A==}
+    engines: {node: '>=22'}
 
-  '@universal-middleware/node@0.1.0':
-    resolution: {integrity: sha512-I03mkOhw0Ka28MtALkpoGJYE8YYSJxmq/iambaqKGXxlFXgLI/VXlw0LmX9iansUzbolNq4hWFMfHyNp2xb4jA==}
+  '@universal-middleware/node@0.2.9':
+    resolution: {integrity: sha512-a1zIvxlYGxCp1jPpkCsytDxGjyFwCevG/xkeGue1kS/NRF3Oxh8iZMQqdq/ojmiNKTVdXyPVJDtZ+8g8tM/FdA==}
+    engines: {node: '>=22'}
 
   '@vitejs/plugin-react@5.1.1':
     resolution: {integrity: sha512-WQfkSw0QbQ5aJ2CHYw23ZGkqnRwqKHD/KYsMeTkZzPT4Jcf0DcBxBtwMJxnu6E7oxw5+JC6ZAiePgh28uJ1HBA==}
@@ -2681,8 +2794,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  convert-route@1.1.1:
-    resolution: {integrity: sha512-FENJ90K52uyE/qpbjy0i0gbglgKaL50BweqXx2OPaSG/pby2woRrnAdSVcGCdFFVvb/u/UTGqKybohiqcFWCMQ==}
+  convert-route@2.0.0:
+    resolution: {integrity: sha512-AmkhLDhWQhWjniqUxv4s4u50MlDeFFpmdGb8qojEUMGN2VBjHjxrLw2Mgx71PsVvXPgcN32dEJX1qQf70cAqCQ==}
 
   convert-source-map@1.9.0:
     resolution: {integrity: sha512-ASFBup0Mz1uyiIjANan1jzLQami9z1PoYSZCiiYW2FczPbenXc45FZdBZLzOT+r6+iciuEModtmCti+hjaAk0A==}
@@ -3117,6 +3230,9 @@ packages:
     resolution: {integrity: sha512-ISQTe55T2ao7XtlAStud6qwYPZjE4GK1S/BeVPus4jrq6JuOnQ00YKQC581RWhR122W7msZV263KzVeLoqidyQ==}
     engines: {node: '>=12'}
 
+  magic-string@1.4.5:
+    resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
+
   math-intrinsics@1.1.0:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
@@ -3286,6 +3402,10 @@ packages:
 
   picomatch@4.0.4:
     resolution: {integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==}
+    engines: {node: '>=12'}
+
+  picomatch@4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
   pixelmatch@5.3.0:
@@ -3671,13 +3791,19 @@ packages:
     resolution: {integrity: sha512-l0OE8wL34P4nJH/H2ffoaniAokM2qSmrtXHmlpvYr5AVVX8msAyW0l8NVJFDxlSK4u3Uh/f41cQheDVdnYijwQ==}
     hasBin: true
 
+  rolldown@1.4.0:
+    resolution: {integrity: sha512-Ta8smLdthVphb6Zmlyv4YisqDiIYDEbBq1YredOKKeZ2BiA20iQNdXH2Ox6k8y0g+sqH3JOu46rvnaU2MmO8nQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+
   rollup@4.46.2:
     resolution: {integrity: sha512-WMmLFI+Boh6xbop+OAGo9cQ3OgX9MIg7xOQjn+pTCwOkk+FNDAeAemXkJ3HzDJrVXleLOFVa1ipuc1AmEx1Dwg==}
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
-  rou3@0.8.1:
-    resolution: {integrity: sha512-ePa+XGk00/3HuCqrEnK3LxJW7I0SdNg6EFzKUJG73hMAdDcOUC/i/aSz7LSDwLrGr33kal/rqOGydzwl6U7zBA==}
+  rou3@1.0.0:
+    resolution: {integrity: sha512-ySeaQkSrua+ut9g+65I7FHqOFBaY8tV0FmccXItoq0q21se32Q3u4YiW7/RqXSosWgYJaaKwRHXy3BST9PeCNQ==}
+    engines: {node: '>=20.19.0'}
 
   rrweb-cssom@0.7.1:
     resolution: {integrity: sha512-TrEMa7JGdVm0UThDJSx7ddw5nVm3UJS9o9CCIZ72B1vSyEZoziDqBYP3XIoi/12lKrJR8rE3jeFHMok2F/Mnsg==}
@@ -3710,6 +3836,11 @@ packages:
 
   semver@7.7.4:
     resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -3770,8 +3901,8 @@ packages:
   spdx-license-ids@3.0.21:
     resolution: {integrity: sha512-Bvg/8F5XephndSK3JffaRqdT+gyhfqIPwDHpX80tJrF8QQRYMo8sNMeaZ2Dp5+jhwKnUmIOyFFQfHRkjJm5nXg==}
 
-  srvx@0.11.15:
-    resolution: {integrity: sha512-iXsux0UcOjdvs0LCMa2Ws3WwcDUozA3JN3BquNXkaFPP7TpRqgunKdEgoZ/uwb1J6xaYHfxtz9Twlh6yzwM6Tg==}
+  srvx@1.0.8:
+    resolution: {integrity: sha512-ngFS/J6St4PJfHRHGjr78xkPPtbyXtdMOLNE4x/XZunEK3OhV7aGUWMHf9WTUEy6wm1U0W4okkd82ZFFWRVQTw==}
     engines: {node: '>=20.16.0'}
     hasBin: true
 
@@ -3861,6 +3992,10 @@ packages:
     resolution: {integrity: sha512-pn99VhoACYR8nFHhxqix+uvsbXineAasWm5ojXoN8xEwK5Kd3/TrhNn1wByuD52UxWRLy8pu+kRMniEi6Eq9Zg==}
     engines: {node: '>=12.0.0'}
 
+  tinyglobby@0.2.17:
+    resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
+    engines: {node: '>=12.0.0'}
+
   tinypool@1.1.1:
     resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
     engines: {node: ^18.0.0 || >=20.0.0}
@@ -3895,8 +4030,8 @@ packages:
     resolution: {integrity: sha512-Loo5UUvLD9ScZ6jh8beX1T6sO1w2/MpCRpEP7V280GKMVUQ0Jzar2U3UJPsrdbziLEMMhu3Ujnq//rhiFuIeag==}
     engines: {node: '>=6'}
 
-  tough-cookie@6.0.0:
-    resolution: {integrity: sha512-kXuRi1mtaKMrsLUxz3sQYvVl37B0Ns6MzfrtV5DvJceE9bPyspOqk9xxv7XbZWcfLWbFmm997vl83qUWVJA64w==}
+  tough-cookie@6.1.0:
+    resolution: {integrity: sha512-FTxc8u8Kl2tz0Lat1u8ksvcy8bwHRyEMawwTWybo51JqaC6O7SvfuhAKg+Ld6VqyIe2QRJBzY9HA7y2WyFRT2w==}
     engines: {node: '>=16'}
 
   tr46@0.0.3:
@@ -3959,13 +4094,13 @@ packages:
   validate-npm-package-license@3.0.4:
     resolution: {integrity: sha512-DpKm2Ui/xN7/HQKCtpZxoRWBhZ9Z0kqtygG8XCgNQ8ZlDnxuQmWhj566j8fN4Cu3/JmbhsDo7fcAJq4s9h27Ew==}
 
-  vike@0.4.259:
-    resolution: {integrity: sha512-5S+rgfLYfozCqXTlyZzr6P4FXOIoPcsSbqYO32keBK2Jun4AKR5BI/sQiP3w09Zq/WZkywEu0ofHFAAxtaIdSg==}
+  vike@0.4.271:
+    resolution: {integrity: sha512-ZT/jUs8S7JLFdSUln2Qy3tEwn7N2sgULH75HQCBmf9AtiOrTTOf1ZyMNogHNXKpCiphcpQPEOZQYjzYqpaNOUw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
       react-streaming: '>=0.3.42'
-      vite: '>=6.3.0'
+      vite: '>=7.1.0'
     peerDependenciesMeta:
       react-streaming:
         optional: true
@@ -3977,8 +4112,8 @@ packages:
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
 
-  vite-plugin-wrapper@0.1.0:
-    resolution: {integrity: sha512-orELI9PzoYKFRsI8TP4pTt05rL0oS68u8kJSANpJLZWdYdkqEsjEPrTLG1U/7x5PlACxIebmkbiBPaCg/oPSsw==}
+  vite-plugin-wrapper@0.1.1:
+    resolution: {integrity: sha512-hbY5eLvv9YZ+SWLJ6wQRunzDCSiN59WuzBgYlhbiQSD2seDiUfmfuaSGBS07oPpA5+RAX2oDV2BGyusfKNcZcQ==}
     peerDependencies:
       vite: '>=7'
 
@@ -4453,13 +4588,15 @@ snapshots:
 
   '@brillout/import@0.2.6': {}
 
-  '@brillout/json-serializer@0.5.23': {}
-
   '@brillout/json-serializer@0.5.25': {}
+
+  '@brillout/json-serializer@0.5.27': {}
 
   '@brillout/part-regex@0.1.4': {}
 
   '@brillout/picocolors@1.0.30': {}
+
+  '@brillout/picocolors@1.0.31': {}
 
   '@brillout/release-me@0.5.12(conventional-commits-filter@5.0.0)':
     dependencies:
@@ -4496,6 +4633,11 @@ snapshots:
     dependencies:
       '@brillout/import': 0.2.6
       '@brillout/picocolors': 1.0.30
+
+  '@brillout/vite-plugin-server-entry@0.7.24':
+    dependencies:
+      '@brillout/import': 0.2.6
+      '@brillout/picocolors': 1.0.31
 
   '@chakra-ui/react@3.13.0(@emotion/react@11.14.0(@types/react@19.2.7)(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
     dependencies:
@@ -4816,6 +4958,8 @@ snapshots:
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
 
+  '@jridgewell/sourcemap-codec@1.6.0': {}
+
   '@jridgewell/trace-mapping@0.3.30':
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
@@ -4937,6 +5081,8 @@ snapshots:
 
   '@oxc-project/types@0.152.0': {}
 
+  '@oxc-project/types@0.161.0': {}
+
   '@pandacss/is-valid-prop@0.41.0': {}
 
   '@pkgjs/parseargs@0.11.0':
@@ -5025,7 +5171,59 @@ snapshots:
       react: 19.2.1
       react-redux: 9.2.0(@types/react@19.2.7)(react@19.2.1)(redux@5.0.1)
 
+  '@rolldown/binding-android-arm-eabi@1.4.0':
+    optional: true
+
+  '@rolldown/binding-android-arm64@1.4.0':
+    optional: true
+
+  '@rolldown/binding-darwin-arm64@1.4.0':
+    optional: true
+
+  '@rolldown/binding-darwin-x64@1.4.0':
+    optional: true
+
+  '@rolldown/binding-freebsd-x64@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-arm-gnueabihf@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-arm64-gnu@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-arm64-musl@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-ppc64-gnu@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-s390x-gnu@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-x64-gnu@1.4.0':
+    optional: true
+
+  '@rolldown/binding-linux-x64-musl@1.4.0':
+    optional: true
+
+  '@rolldown/binding-openharmony-arm64@1.4.0':
+    optional: true
+
+  '@rolldown/binding-wasm32-wasi@1.4.0':
+    dependencies:
+      '@oxc-project/types': 0.161.0
+    optional: true
+
+  '@rolldown/binding-win32-arm64-msvc@1.4.0':
+    optional: true
+
+  '@rolldown/binding-win32-x64-msvc@1.4.0':
+    optional: true
+
   '@rolldown/pluginutils@1.0.0-beta.47': {}
+
+  '@rolldown/pluginutils@1.1.1': {}
 
   '@rollup/rollup-android-arm-eabi@4.46.2':
     optional: true
@@ -5488,35 +5686,33 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@universal-deploy/netlify@0.2.2(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))':
+  '@universal-deploy/netlify@0.2.5(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))':
     dependencies:
-      '@universal-deploy/store': 0.2.1(srvx@0.11.15)
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
       vite: 7.3.0(@types/node@24.0.8)
     transitivePeerDependencies:
       - srvx
 
-  '@universal-deploy/node@0.1.6(vite@7.3.0(@types/node@24.0.8))':
+  '@universal-deploy/node@0.1.15(vite@7.3.0(@types/node@24.0.8))':
     dependencies:
-      '@universal-deploy/store': 0.2.1(srvx@0.11.15)
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
       magic-string: 0.30.21
-      srvx: 0.11.15
+      srvx: 1.0.8
     optionalDependencies:
       vite: 7.3.0(@types/node@24.0.8)
 
-  '@universal-deploy/store@0.2.1(srvx@0.11.15)':
-    dependencies:
-      rou3: 0.8.1
+  '@universal-deploy/store@0.3.0(srvx@1.0.8)':
     optionalDependencies:
-      srvx: 0.11.15
+      srvx: 1.0.8
 
-  '@universal-deploy/vite@0.1.9(hono@4.12.14)(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))':
+  '@universal-deploy/vite@0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))':
     dependencies:
-      '@universal-deploy/netlify': 0.2.2(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
-      '@universal-deploy/node': 0.1.6(vite@7.3.0(@types/node@24.0.8))
-      '@universal-deploy/store': 0.2.1(srvx@0.11.15)
-      '@universal-middleware/express': 0.4.26(hono@4.12.14)(srvx@0.11.15)
+      '@universal-deploy/netlify': 0.2.5(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+      '@universal-deploy/node': 0.1.15(vite@7.3.0(@types/node@24.0.8))
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
+      '@universal-middleware/express': 0.6.2(hono@4.12.14)(srvx@1.0.8)
       magic-string: 0.30.21
-      rou3: 0.8.1
+      rou3: 1.0.0
     optionalDependencies:
       vite: 7.3.0(@types/node@24.0.8)
     transitivePeerDependencies:
@@ -5530,18 +5726,18 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/core@0.4.17(hono@4.12.14)(srvx@0.11.15)':
+  '@universal-middleware/core@0.7.2(hono@4.12.14)(srvx@1.0.8)':
     dependencies:
       regexparam: 3.0.0
-      tough-cookie: 6.0.0
+      tough-cookie: 6.1.0
     optionalDependencies:
       hono: 4.12.14
-      srvx: 0.11.15
+      srvx: 1.0.8
 
-  '@universal-middleware/express@0.4.26(hono@4.12.14)(srvx@0.11.15)':
+  '@universal-middleware/express@0.6.2(hono@4.12.14)(srvx@1.0.8)':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.14)(srvx@0.11.15)
-      '@universal-middleware/node': 0.1.0(hono@4.12.14)(srvx@0.11.15)
+      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
+      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -5553,9 +5749,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/node@0.1.0(hono@4.12.14)(srvx@0.11.15)':
+  '@universal-middleware/node@0.2.9(hono@4.12.14)(srvx@1.0.8)':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.14)(srvx@0.11.15)
+      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -6330,7 +6526,7 @@ snapshots:
     dependencies:
       meow: 13.2.0
 
-  convert-route@1.1.1: {}
+  convert-route@2.0.0: {}
 
   convert-source-map@1.9.0: {}
 
@@ -6542,6 +6738,10 @@ snapshots:
   fdir@6.5.0(picomatch@4.0.4):
     optionalDependencies:
       picomatch: 4.0.4
+
+  fdir@6.5.0(picomatch@4.0.7):
+    optionalDependencies:
+      picomatch: 4.0.7
 
   fill-range@7.1.1:
     dependencies:
@@ -6806,6 +7006,10 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.5.5
 
+  magic-string@1.4.5:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
   math-intrinsics@1.1.0: {}
 
   meow@13.2.0: {}
@@ -6960,6 +7164,8 @@ snapshots:
   picomatch@2.3.1: {}
 
   picomatch@4.0.4: {}
+
+  picomatch@4.0.7: {}
 
   pixelmatch@5.3.0:
     dependencies:
@@ -7411,6 +7617,28 @@ snapshots:
     dependencies:
       glob: 10.5.0
 
+  rolldown@1.4.0:
+    dependencies:
+      '@oxc-project/types': 0.161.0
+      '@rolldown/pluginutils': 1.1.1
+    optionalDependencies:
+      '@rolldown/binding-android-arm-eabi': 1.4.0
+      '@rolldown/binding-android-arm64': 1.4.0
+      '@rolldown/binding-darwin-arm64': 1.4.0
+      '@rolldown/binding-darwin-x64': 1.4.0
+      '@rolldown/binding-freebsd-x64': 1.4.0
+      '@rolldown/binding-linux-arm-gnueabihf': 1.4.0
+      '@rolldown/binding-linux-arm64-gnu': 1.4.0
+      '@rolldown/binding-linux-arm64-musl': 1.4.0
+      '@rolldown/binding-linux-ppc64-gnu': 1.4.0
+      '@rolldown/binding-linux-s390x-gnu': 1.4.0
+      '@rolldown/binding-linux-x64-gnu': 1.4.0
+      '@rolldown/binding-linux-x64-musl': 1.4.0
+      '@rolldown/binding-openharmony-arm64': 1.4.0
+      '@rolldown/binding-wasm32-wasi': 1.4.0
+      '@rolldown/binding-win32-arm64-msvc': 1.4.0
+      '@rolldown/binding-win32-x64-msvc': 1.4.0
+
   rollup@4.46.2:
     dependencies:
       '@types/estree': 1.0.8
@@ -7437,7 +7665,7 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.46.2
       fsevents: 2.3.3
 
-  rou3@0.8.1: {}
+  rou3@1.0.0: {}
 
   rrweb-cssom@0.7.1: {}
 
@@ -7466,6 +7694,8 @@ snapshots:
   semver@6.3.1: {}
 
   semver@7.7.4: {}
+
+  semver@7.8.6: {}
 
   sentry@0.45.0: {}
 
@@ -7514,7 +7744,7 @@ snapshots:
 
   spdx-license-ids@3.0.21: {}
 
-  srvx@0.11.15: {}
+  srvx@1.0.8: {}
 
   stackback@0.0.2: {}
 
@@ -7592,6 +7822,11 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.4)
       picomatch: 4.0.4
 
+  tinyglobby@0.2.17:
+    dependencies:
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
+
   tinypool@1.1.1: {}
 
   tinyrainbow@2.0.0: {}
@@ -7619,7 +7854,7 @@ snapshots:
       universalify: 0.2.0
       url-parse: 1.5.10
 
-  tough-cookie@6.0.0:
+  tough-cookie@6.1.0:
     dependencies:
       tldts: 7.0.19
 
@@ -7696,30 +7931,30 @@ snapshots:
       spdx-correct: 3.2.0
       spdx-expression-parse: 3.0.1
 
-  vike@0.4.259(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8)):
+  vike@0.4.271(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)):
     dependencies:
       '@babel/core': 7.28.5
       '@babel/types': 7.28.5
       '@brillout/import': 0.2.6
-      '@brillout/json-serializer': 0.5.23
-      '@brillout/picocolors': 1.0.30
-      '@brillout/vite-plugin-server-entry': 0.7.18
-      '@universal-deploy/store': 0.2.1(srvx@0.11.15)
-      '@universal-deploy/vite': 0.1.9(hono@4.12.14)(srvx@0.11.15)(vite@7.3.0(@types/node@24.0.8))
-      '@universal-middleware/core': 0.4.17(hono@4.12.14)(srvx@0.11.15)
-      '@universal-middleware/node': 0.1.0(hono@4.12.14)(srvx@0.11.15)
+      '@brillout/json-serializer': 0.5.27
+      '@brillout/picocolors': 1.0.31
+      '@brillout/vite-plugin-server-entry': 0.7.24
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
+      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
+      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
       cac: 6.7.14
-      convert-route: 1.1.1
+      convert-route: 2.0.0
       es-module-lexer: 1.7.0
-      esbuild: 0.27.2
       json5: 2.2.3
-      magic-string: 0.30.21
-      picomatch: 4.0.4
-      semver: 7.7.4
+      magic-string: 1.4.5
+      picomatch: 4.0.7
+      rolldown: 1.4.0
+      semver: 7.8.6
       sirv: 3.0.2
       source-map-support: 0.5.21
-      tinyglobby: 0.2.16
-      vite-plugin-wrapper: 0.1.0(vite@7.3.0(@types/node@24.0.8))
+      tinyglobby: 0.2.17
+      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8))
     optionalDependencies:
       react-streaming: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       vite: 7.3.0(@types/node@24.0.8)
@@ -7756,7 +7991,7 @@ snapshots:
       - tsx
       - yaml
 
-  vite-plugin-wrapper@0.1.0(vite@7.3.0(@types/node@24.0.8)):
+  vite-plugin-wrapper@0.1.1(vite@7.3.0(@types/node@24.0.8)):
     dependencies:
       vite: 7.3.0(@types/node@24.0.8)
 

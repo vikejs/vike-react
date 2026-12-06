@@ -156,7 +156,7 @@ export function ShowDetails() {
 
 Props go to the server component. `fallback` shows until it loads, and without one, your [`+Loading`](https://vike.dev/Loading) shows.
 The browser reuses the result for up to `rsc: { staleTime }` ms (default 60 000), or until an action runs. Unmounted results may be evicted sooner.
-Any browser can call it too: check authorization in it.
+Any browser can call the server function directly: check authorization inside it.
 
 ## `getPageContext()` and `getRequestContext()`
 
@@ -193,7 +193,7 @@ export async function setTheme(formData: FormData) {
 
 ## `pageContext.cookies`
 
-It has `get()`, `getAll()`, `has()`, `set()` and `delete()`. Hooks find it on `pageContext`:
+It has `get()`, `getAll()`, `has()`, `set()` and `delete()`. In a hook, read `pageContext.cookies`:
 
 ```ts
 // pages/account/+guard.ts
@@ -219,6 +219,8 @@ Upgrade to the versions under [Requirements](#requirements-and-status). Install 
   }
 }
 ```
+
+Replace any deprecated `vike-react/clientOnly` imports with `<ClientOnly>` (`vike-react-rsc/ClientOnly`).
 
 With `components: "client"` in your root `+config`, your components run as they do with `vike-react`:
 
@@ -251,12 +253,12 @@ A file with no directive that imports this page's file becomes a server componen
 ## Same as `vike-react`
 
 [Its settings](https://vike.dev/vike-react) work the same.
-Its hooks and components have the same paths under `vike-react-rsc/`, e.g. `vike-react-rsc/useData`.
+Its non-deprecated hooks and components have the same paths under `vike-react-rsc/`, e.g. `vike-react-rsc/useData`.
 HTML streaming follows [`+stream`](https://vike.dev/stream). By default, the first load waits for every `<Suspense>`.
 
 ## Error handling
 
-A component that throws shows the nearest error boundary above it, else your [error page](https://vike.dev/error-page).
+When a component throws, React renders the nearest error boundary's fallback above it, or your [error page](https://vike.dev/error-page) if there is no boundary.
 Boundaries only run in the browser, so to catch a throw on a first load, put a `<Suspense>` inside the boundary:
 
 ```tsx

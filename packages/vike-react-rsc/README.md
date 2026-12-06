@@ -220,7 +220,7 @@ Upgrade to the versions under [Requirements](#requirements-and-status). Install 
 }
 ```
 
-Replace any deprecated `vike-react/clientOnly` imports with `<ClientOnly>` (`vike-react-rsc/ClientOnly`), and `streamIsRequired: true` with `stream: { require: true, enable: null }` (or add `require: true` to an existing `stream` setting).
+Replace any deprecated `vike-react/clientOnly` imports with `<ClientOnly>` (`vike-react-rsc/ClientOnly`), and `streamIsRequired: true` with `stream: { require: true, enable: null }` (if `stream` is already set, convert `true`/`false` to `{ enable: value }` or `'node'`/`'web'` to `{ type: value }` and add `require: true` unless `require` is already set).
 
 With `components: "client"` in your root `+config`, your components run as they do with `vike-react`:
 

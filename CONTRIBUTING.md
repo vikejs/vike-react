@@ -47,7 +47,7 @@ That's it. You can now test your modifications.
 
 ## System requirements
 
-- Node.js `>=16.0.0`
+- Node.js `>=22.18.0`
 - pnpm `>=9.0.0`
 
 > [!NOTE]

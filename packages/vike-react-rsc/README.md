@@ -220,7 +220,7 @@ Upgrade to the versions under [Requirements](#requirements-and-status). Install 
 }
 ```
 
-Replace any deprecated `vike-react/clientOnly` imports with `<ClientOnly>` (`vike-react-rsc/ClientOnly`).
+Replace any deprecated `vike-react/clientOnly` imports with `<ClientOnly>` (`vike-react-rsc/ClientOnly`), and `streamIsRequired: true` with `stream: { require: true, enable: null }` (or add `require: true` to an existing `stream` setting).
 
 With `components: "client"` in your root `+config`, your components run as they do with `vike-react`:
 
@@ -252,7 +252,7 @@ A file with no directive that imports this page's file becomes a server componen
 
 ## Same as `vike-react`
 
-[Its settings](https://vike.dev/vike-react) work the same.
+[Its non-deprecated settings](https://vike.dev/vike-react) work the same.
 Its non-deprecated hooks and components have the same paths under `vike-react-rsc/`, e.g. `vike-react-rsc/useData`.
 HTML streaming follows [`+stream`](https://vike.dev/stream). By default, the first load waits for every `<Suspense>`.
 

@@ -1,0 +1,115 @@
+{
+  "name": "vike-react-rsc",
+  "version": "0.0.0",
+  "repository": "https://github.com/vikejs/vike-react",
+  "homepage": "https://github.com/vikejs/vike-react/tree/main/packages/vike-react-rsc#readme",
+  "description": "React Server Components for Vike",
+  "type": "module",
+  "scripts": {
+    "dev": "tsdown --watch --sourcemap",
+    "build": "tsdown",
+    "release": "release-me patch",
+    "release:minor": "release-me minor",
+    "release:major": "release-me major",
+    "release:commit": "release-me commit"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts"
+    },
+    "./config": "./dist/config.js",
+    "./server": {
+      "react-server": "./dist/server.rsc.js",
+      "default": "./dist/server.js"
+    },
+    "./client": {
+      "react-server": "./dist/client.rsc.js",
+      "default": "./dist/client.js"
+    },
+    "./pageContext": {
+      "react-server": "./dist/pageContext.rsc.js",
+      "default": "./dist/pageContext.js"
+    },
+    "./usePageContext": {
+      "react-server": "./dist/hooks/usePageContext.rsc.js",
+      "default": "./dist/hooks/usePageContext.js"
+    },
+    "./useData": {
+      "react-server": "./dist/hooks/useData.rsc.js",
+      "default": "./dist/hooks/useData.js"
+    },
+    "./useHydrated": "./dist/hooks/useHydrated.js",
+    "./useConfig": {
+      "react-server": "./dist/hooks/useConfig/useConfig.rsc.js",
+      "worker": "./dist/hooks/useConfig/useConfig-server.js",
+      "browser": "./dist/hooks/useConfig/useConfig-client.js",
+      "default": "./dist/hooks/useConfig/useConfig-server.js"
+    },
+    "./Config": {
+      "react-server": "./dist/components/Config/Config.rsc.js",
+      "worker": "./dist/components/Config/Config-server.js",
+      "browser": "./dist/components/Config/Config-client.js",
+      "default": "./dist/components/Config/Config-server.js"
+    },
+    "./Head": {
+      "react-server": "./dist/components/Head/Head.rsc.js",
+      "worker": "./dist/components/Head/Head-server.js",
+      "browser": "./dist/components/Head/Head-client.js",
+      "default": "./dist/components/Head/Head-server.js"
+    },
+    "./ClientOnly": {
+      "react-server": "./dist/components/ClientOnly.rsc.js",
+      "default": "./dist/components/ClientOnly.js"
+    },
+    "./__internal/browser": "./dist/__internal/browser.js",
+    "./__internal/browserHooks": "./dist/__internal/browserHooks.client.js",
+    "./__internal/ssr": "./dist/__internal/ssr.server.js",
+    "./__internal/rsc": "./dist/__internal/rsc.js",
+    "./__internal/middleware": "./dist/__internal/middleware.js",
+    "./__internal/LoadingBoundary": "./dist/components/LoadingBoundary.js",
+    "./__internal/Loading": "./dist/integration/Loading.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "vike",
+    "react",
+    "rsc",
+    "react-server-components",
+    "server-components",
+    "server-actions"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@vitejs/plugin-rsc": "^0.5.39",
+    "react": ">=19.3.1 <20",
+    "react-dom": ">=19.3.1 <20",
+    "react-server-dom-webpack": ">=19.3.1 <20",
+    "vike": ">=0.4.271",
+    "vite": ">=8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-server-dom-webpack": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@brillout/json-serializer": "^0.5.27",
+    "@universal-middleware/core": "^0.7.1",
+    "react-streaming": "^0.4.26",
+    "vitefu": "^1.1.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsdown": "^0.22.14",
+    "typescript": "^7.0.2",
+    "vike": "^0.4.271",
+    "vite": "^8.2.0",
+    "@vitejs/plugin-rsc": "^0.5.39"
+  }
+}

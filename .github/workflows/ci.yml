@@ -34,7 +34,7 @@ jobs:
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           # TO-DO/eventually: try using the cache again
           # The cache breaks playwright installation, see https://github.com/vikejs/vike-vue/pull/119
           # cache: "pnpm"

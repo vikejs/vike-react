@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "lib": ["ESNext", "DOM", "DOM.Iterable", "DOM.AsyncIterable"],
+    "target": "ESNext",
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "types": ["vite/client", "@vitejs/plugin-rsc/types"],
+    // The RSC plugin and react-streaming must resolve the same ReactFormState as this package.
+    "paths": { "react-dom/*": ["./node_modules/@types/react-dom/*.d.ts"] },
+    "useDefineForClassFields": true,
+
+    /* Bundler mode */
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "isolatedDeclarations": true,
+    "declaration": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}

@@ -29,7 +29,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
   const { page, renderPromise, renderPromiseReject } = getPageElement(pageContext, () => {
-    // Not in the `finally` below: React reports an error thrown by a useEffect() of the page before the `finally` runs, while renderPromise is already resolved
+    // The `finally` below is too late: if a useEffect() of the page throws, then React calls onUncaughtError() in the same task as this callback, before the `finally` runs (a microtask). Step-by-step: https://github.com/vikejs/vike-react/pull/262#discussion_r4863183648
     delete globalObject.onUncaughtErrorLocal
   })
   pageContext.page = page

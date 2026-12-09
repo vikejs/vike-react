@@ -26,7 +26,8 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   // - Store hydration https://github.com/vikejs/vike-react/issues/110
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
-  const { page, renderPromise, renderPromiseReject, isRenderPromiseSettled } = getPageElement(pageContext)
+  const { page, renderPromise, renderPromiseResolve, renderPromiseReject, isRenderPromiseSettled } =
+    getPageElement(pageContext)
   pageContext.page = page
 
   // Local callback for current page
@@ -65,13 +66,10 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   }
   pageContext.root = globalObject.root
 
-  const renderPromiseOrAbort = new Promise<void>((resolve, reject) => {
-    renderPromise.then(resolve, reject)
-    // https://vike.dev/onRenderClient#abort
-    if (pageContext.abortSignal?.aborted) resolve()
-    else pageContext.abortSignal?.addEventListener('abort', () => resolve())
-  })
-  await renderPromiseOrAbort
+  // https://vike.dev/onRenderClient#abort
+  if (pageContext.abortSignal?.aborted) renderPromiseResolve()
+  else pageContext.abortSignal?.addEventListener('abort', () => renderPromiseResolve())
+  await renderPromise
 
   // The user navigated away => skip the page's head and +onAfterRenderClient but keep the hydration's call that testing tools wait for
   if (pageContext.abortSignal?.aborted && !pageContext.isHydration) return

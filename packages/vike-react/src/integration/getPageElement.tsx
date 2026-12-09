@@ -57,7 +57,13 @@ function getPageElement(pageContext: PageContext) {
     page = <React.StrictMode>{page}</React.StrictMode>
   }
 
-  return { page, renderPromise, renderPromiseReject, isRenderPromiseSettled: () => isRenderPromiseSettled }
+  return {
+    page,
+    renderPromise,
+    renderPromiseResolve,
+    renderPromiseReject,
+    isRenderPromiseSettled: () => isRenderPromiseSettled,
+  }
 }
 
 function VikeReactProviderRenderPromise({

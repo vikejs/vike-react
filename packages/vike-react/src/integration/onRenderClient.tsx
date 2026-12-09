@@ -18,11 +18,11 @@ const globalObject = getGlobalObject<{
   root?: ReactDOM.Root
   onUncaughtErrorLocal?: (err: unknown) => void
   // The pageContext last given to React
-  pageContextRendered?: PageContextClient
+  pageContextCurrent?: PageContextClient
 }>('onRenderClient.tsx', {})
 
 async function onRenderClient(pageContext: PageContextClient & PageContextInternal) {
-  globalObject.pageContextRendered = pageContext
+  globalObject.pageContextCurrent = pageContext
   pageContext._headAlreadySet = pageContext.isHydration
 
   // Use case:
@@ -117,7 +117,7 @@ function onUncaughtErrorGlobal(
   if (isObject(errorEnhanced)) errorEnhanced.isAlreadyLogged = true
   if (globalObject.onUncaughtErrorLocal) globalObject.onUncaughtErrorLocal(errorEnhanced)
   // The page already rendered => let Vike render the error page
-  else handleErrorExternal(errorEnhanced, { pageContext: globalObject.pageContextRendered! })
+  else handleErrorExternal(errorEnhanced, { pageContext: globalObject.pageContextCurrent! })
   userOptions?.onUncaughtError?.call(this, errorEnhanced, errorInfo)
 }
 type OnUncaughtError = RootOptions['onUncaughtError']

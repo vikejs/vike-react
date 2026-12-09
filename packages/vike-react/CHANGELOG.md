@@ -6,7 +6,10 @@
 * render `<meta charset>` before the assets Vike injects ([#263](https://github.com/vikejs/vike-react/issues/263)) ([817b5d7](https://github.com/vikejs/vike-react/commit/817b5d72f51b49039562a2fa9c3200ec5921bebc))
 
 
-### BREAKING CHANGES
+### MINOR BREAKING CHANGES
+
+> [!NOTE]
+> We recommend ignoring `MINOR BREAKING CHANGES` unless this version breaks your app, see [Vike Versioning](https://vike.dev/versioning).
 
 * Update Vike to `0.5.0` or above.
 

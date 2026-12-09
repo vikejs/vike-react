@@ -43,7 +43,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.0.3
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       graphql:
         specifier: ^16.9.0
         version: 16.10.0
@@ -58,16 +58,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vike-react-apollo:
         specifier: 0.1.9
         version: link:../../packages/vike-react-apollo
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   examples/full:
     dependencies:
@@ -79,7 +79,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.1.1
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       react:
         specifier: ^19.2.1
         version: 19.2.1
@@ -94,19 +94,19 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   examples/minimal:
     dependencies:
       '@vitejs/plugin-react':
         specifier: ^5.0.3
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       react:
         specifier: ^19.2.1
         version: 19.2.1
@@ -115,13 +115,13 @@ importers:
         version: 19.2.1(react@19.2.1)
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   examples/query:
     dependencies:
@@ -136,7 +136,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.0.3
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       react:
         specifier: ^19.2.1
         version: 19.2.1
@@ -148,16 +148,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vike-react-query:
         specifier: 0.1.14
         version: link:../../packages/vike-react-query
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   examples/redux:
     dependencies:
@@ -172,7 +172,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.0.3
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       react:
         specifier: ^19.2.1
         version: 19.2.1
@@ -187,16 +187,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vike-react-redux:
         specifier: 0.1.4
         version: link:../../packages/vike-react-redux
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   examples/rsc:
     dependencies:
@@ -247,7 +247,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.0.3
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       hono:
         specifier: ^4.12.14
         version: 4.12.14
@@ -262,16 +262,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vike-react-sentry:
         specifier: 0.2.0
         version: link:../../packages/vike-react-sentry
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   examples/zustand:
     dependencies:
@@ -283,7 +283,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.0.4
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       immer:
         specifier: ^10.1.3
         version: 10.1.3
@@ -298,16 +298,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vike-react-zustand:
         specifier: 0.1.11
         version: link:../../packages/vike-react-zustand
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
       zustand:
         specifier: ^5.0.8
         version: 5.0.8(@types/react@19.2.7)(immer@10.1.3)(react@19.2.1)(use-sync-external-store@1.4.0(react@19.2.1))
@@ -344,22 +344,22 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-antd:
     devDependencies:
       '@ant-design/cssinjs':
         specifier: ^1.22.1
-        version: 1.23.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 1.23.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@types/react':
         specifier: ^19.1.13
         version: 19.2.7
       antd:
         specifier: ^5.22.5
-        version: 5.24.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 5.24.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react:
         specifier: ^19.2.1
         version: 19.2.1
@@ -371,13 +371,13 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-apollo:
     dependencies:
@@ -420,19 +420,19 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-chakra:
     devDependencies:
       '@chakra-ui/react':
         specifier: ^3.0.2
-        version: 3.13.0(@emotion/react@11.14.0(@types/react@19.2.7)(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 3.13.0(@emotion/react@11.14.0(@types/react@19.2.7)(react@19.2.1))(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@emotion/react':
         specifier: ^11.13.3
         version: 11.14.0(@types/react@19.2.7)(react@19.2.1)
@@ -450,13 +450,13 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-query:
     dependencies:
@@ -475,7 +475,7 @@ importers:
         version: 10.4.1
       '@testing-library/react':
         specifier: ^16.3.2
-        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.3.0(@types/react@19.2.7))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@types/node':
         specifier: ^24.0.8
         version: 24.0.8
@@ -502,16 +502,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
       vitest:
         specifier: ^3.2.4
-        version: 3.2.4(@types/node@24.0.8)(jsdom@24.1.3)
+        version: 3.2.4(@types/node@24.0.8)(jsdom@24.1.3)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-redux:
     dependencies:
@@ -539,13 +539,13 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-rsc:
     dependencies:
@@ -601,13 +601,13 @@ importers:
     devDependencies:
       '@sentry/node':
         specifier: ^11.10.0
-        version: 11.10.0(rollup@4.46.2)
+        version: 11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))
       '@sentry/react':
         specifier: ^11.10.0
         version: 11.10.0(react@19.2.1)
       '@sentry/vite-plugin':
         specifier: ^11.10.0
-        version: 11.10.0(rollup@4.46.2)
+        version: 11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))
       '@types/node':
         specifier: ^24.0.8
         version: 24.0.8
@@ -625,13 +625,13 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-styled-components:
     devDependencies:
@@ -646,19 +646,19 @@ importers:
         version: 5.0.10
       styled-components:
         specifier: ^6.1.13
-        version: 6.1.16(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 6.1.16(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-styled-jsx:
     devDependencies:
@@ -682,13 +682,13 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   packages/vike-react-zustand:
     dependencies:
@@ -731,13 +731,13 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../vike-react
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
       zustand:
         specifier: ^5.0.3
         version: 5.0.8(@types/react@19.2.7)(immer@10.1.3)(react@19.2.1)(use-sync-external-store@1.4.0(react@19.2.1))
@@ -746,13 +746,13 @@ importers:
     dependencies:
       '@sentry/node':
         specifier: ^11.10.0
-        version: 11.10.0(rollup@4.46.2)
+        version: 11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))
       '@sentry/react':
         specifier: ^11.10.0
         version: 11.10.0(react@19.2.1)
       '@sentry/vite-plugin':
         specifier: ^11.10.0
-        version: 11.10.0(rollup@4.46.2)
+        version: 11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))
       '@types/react':
         specifier: ^19.1.13
         version: 19.2.7
@@ -761,7 +761,7 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^5.0.3
-        version: 5.1.1(vite@7.3.0(@types/node@24.0.8))
+        version: 5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       react:
         specifier: ^19.2.0
         version: 19.2.1
@@ -773,16 +773,16 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
-        specifier: 0.6.33
+        specifier: 0.6.34
         version: link:../../packages/vike-react
       vike-react-sentry:
         specifier: 0.2.0
         version: link:../../packages/vike-react-sentry
       vite:
         specifier: ^7.3.0
-        version: 7.3.0(@types/node@24.0.8)
+        version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
 packages:
 
@@ -5308,24 +5308,24 @@ snapshots:
     dependencies:
       '@ant-design/fast-color': 2.0.6
 
-  '@ant-design/cssinjs-utils@1.1.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@ant-design/cssinjs-utils@1.1.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
-      '@ant-design/cssinjs': 1.23.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@ant-design/cssinjs': 1.23.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@babel/runtime': 7.28.6
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  '@ant-design/cssinjs@1.23.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@ant-design/cssinjs@1.23.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
       '@emotion/hash': 0.8.0
       '@emotion/unitless': 0.7.5
       classnames: 2.5.1
       csstype: 3.2.3
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
       stylis: 4.3.6
 
   '@ant-design/fast-color@2.0.6':
@@ -5334,15 +5334,15 @@ snapshots:
 
   '@ant-design/icons-svg@4.4.2': {}
 
-  '@ant-design/icons@5.6.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@ant-design/icons@5.6.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@ant-design/colors': 7.2.0
       '@ant-design/icons-svg': 4.4.2
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   '@ant-design/react-slick@1.1.2(react@19.2.1)':
     dependencies:
@@ -5380,7 +5380,7 @@ snapshots:
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
 
-  '@ark-ui/react@4.9.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@ark-ui/react@4.9.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@internationalized/date': 3.7.0
       '@zag-js/accordion': 0.82.2
@@ -5417,7 +5417,7 @@ snapshots:
       '@zag-js/qr-code': 0.82.2
       '@zag-js/radio-group': 0.82.2
       '@zag-js/rating-group': 0.82.2
-      '@zag-js/react': 0.82.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@zag-js/react': 0.82.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@zag-js/select': 0.82.2
       '@zag-js/signature-pad': 0.82.2
       '@zag-js/slider': 0.82.2
@@ -5435,7 +5435,7 @@ snapshots:
       '@zag-js/tree-view': 0.82.2
       '@zag-js/types': 0.82.2
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   '@asamuzakjp/css-color@3.1.1':
     dependencies:
@@ -5647,9 +5647,9 @@ snapshots:
       '@brillout/import': 0.2.6
       '@brillout/picocolors': 1.0.31
 
-  '@chakra-ui/react@3.13.0(@emotion/react@11.14.0(@types/react@19.2.7)(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@chakra-ui/react@3.13.0(@emotion/react@11.14.0(@types/react@19.2.7)(react@19.2.1))(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
-      '@ark-ui/react': 4.9.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@ark-ui/react': 4.9.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@emotion/is-prop-valid': 1.3.1
       '@emotion/react': 11.14.0(@types/react@19.2.7)(react@19.2.1)
       '@emotion/serialize': 1.3.3
@@ -5659,7 +5659,7 @@ snapshots:
       csstype: 3.1.3
       fast-safe-stringify: 2.1.1
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   '@conventional-changelog/git-client@2.5.1(conventional-commits-filter@5.0.0)(conventional-commits-parser@6.2.0)':
     dependencies:
@@ -6138,70 +6138,70 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.6
 
-  '@rc-component/color-picker@2.0.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/color-picker@2.0.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@ant-design/fast-color': 2.0.6
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  '@rc-component/context@1.4.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/context@1.4.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   '@rc-component/mini-decimal@1.1.0':
     dependencies:
       '@babel/runtime': 7.28.6
 
-  '@rc-component/mutate-observer@1.1.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/mutate-observer@1.1.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  '@rc-component/portal@1.1.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/portal@1.1.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  '@rc-component/qrcode@1.0.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/qrcode@1.0.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  '@rc-component/tour@1.15.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/tour@1.15.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/portal': 1.1.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/portal': 1.1.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  '@rc-component/trigger@2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@rc-component/trigger@2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/portal': 1.1.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/portal': 1.1.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   '@reduxjs/toolkit@2.8.2(react-redux@9.2.0(@types/react@19.2.7)(react@19.2.1)(redux@5.0.1))(react@19.2.1)':
     dependencies:
@@ -6476,7 +6476,7 @@ snapshots:
       - encoding
       - supports-color
 
-  '@sentry/bundler-plugins@11.10.0(rollup@4.46.2)':
+  '@sentry/bundler-plugins@11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))':
     dependencies:
       '@sentry/core': 11.10.0
       dotenv: 17.4.2
@@ -6487,6 +6487,7 @@ snapshots:
       supports-color: 8.1.1
     optionalDependencies:
       rollup: 4.46.2
+      webpack: 5.113.0(lightningcss@1.33.0)
 
   '@sentry/cli-darwin@2.58.6':
     optional: true
@@ -6580,10 +6581,10 @@ snapshots:
       - '@opentelemetry/exporter-trace-otlp-http'
       - supports-color
 
-  '@sentry/node@11.10.0(rollup@4.46.2)':
+  '@sentry/node@11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@sentry/bundler-plugins': 11.10.0(rollup@4.46.2)
+      '@sentry/bundler-plugins': 11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))
       '@sentry/conventions': 0.29.0
       '@sentry/core': 11.10.0
       '@sentry/opentelemetry': 11.10.0(@opentelemetry/api@1.10.0)
@@ -6657,9 +6658,9 @@ snapshots:
       '@sentry/conventions': 0.29.0
       '@sentry/core': 11.10.0
 
-  '@sentry/vite-plugin@11.10.0(rollup@4.46.2)':
+  '@sentry/vite-plugin@11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))':
     dependencies:
-      '@sentry/bundler-plugins': 11.10.0(rollup@4.46.2)
+      '@sentry/bundler-plugins': 11.10.0(rollup@4.46.2)(webpack@5.113.0(lightningcss@1.33.0))
     transitivePeerDependencies:
       - rollup
       - webpack
@@ -6707,7 +6708,7 @@ snapshots:
       picocolors: 1.1.1
       pretty-format: 27.5.1
 
-  '@testing-library/react@16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@testing-library/react@16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.3.0(@types/react@19.2.7))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@babel/runtime': 7.28.6
       '@testing-library/dom': 10.4.1
@@ -6715,7 +6716,7 @@ snapshots:
       react-dom: 19.2.1(react@19.2.1)
     optionalDependencies:
       '@types/react': 19.2.7
-      '@types/react-dom': 19.2.3(@types/react@19.2.7)
+      '@types/react-dom': 19.3.0(@types/react@19.2.7)
 
   '@tybys/wasm-util@0.10.5':
     dependencies:
@@ -6770,6 +6771,11 @@ snapshots:
   '@types/react-dom@19.2.3(@types/react@19.2.7)':
     dependencies:
       '@types/react': 19.2.7
+
+  '@types/react-dom@19.3.0(@types/react@19.2.7)':
+    dependencies:
+      '@types/react': 19.2.7
+    optional: true
 
   '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
@@ -6847,10 +6853,10 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@universal-deploy/netlify@0.2.5(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))':
+  '@universal-deploy/netlify@0.2.5(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))':
     dependencies:
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - srvx
 
@@ -6861,13 +6867,13 @@ snapshots:
     transitivePeerDependencies:
       - srvx
 
-  '@universal-deploy/node@0.1.15(vite@7.3.0(@types/node@24.0.8))':
+  '@universal-deploy/node@0.1.15(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))':
     dependencies:
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
       magic-string: 0.30.21
       srvx: 1.0.8
     optionalDependencies:
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   '@universal-deploy/node@0.1.15(vite@8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4))':
     dependencies:
@@ -6881,16 +6887,16 @@ snapshots:
     optionalDependencies:
       srvx: 1.0.8
 
-  '@universal-deploy/vite@0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))':
+  '@universal-deploy/vite@0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))':
     dependencies:
-      '@universal-deploy/netlify': 0.2.5(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
-      '@universal-deploy/node': 0.1.15(vite@7.3.0(@types/node@24.0.8))
+      '@universal-deploy/netlify': 0.2.5(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+      '@universal-deploy/node': 0.1.15(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
       '@universal-middleware/express': 0.6.2(hono@4.12.14)(srvx@1.0.8)
       magic-string: 0.30.21
       rou3: 1.0.0
     optionalDependencies:
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -6960,7 +6966,7 @@ snapshots:
       - hono
       - srvx
 
-  '@vitejs/plugin-react@5.1.1(vite@7.3.0(@types/node@24.0.8))':
+  '@vitejs/plugin-react@5.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))':
     dependencies:
       '@babel/core': 7.28.5
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.5)
@@ -6968,7 +6974,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.47
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -6997,13 +7003,13 @@ snapshots:
       chai: 5.2.0
       tinyrainbow: 2.0.0
 
-  '@vitest/mocker@3.2.4(vite@7.3.0(@types/node@24.0.8))':
+  '@vitest/mocker@3.2.4(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))':
     dependencies:
       '@vitest/spy': 3.2.4
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   '@vitest/pretty-format@3.2.4':
     dependencies:
@@ -7488,14 +7494,14 @@ snapshots:
       '@zag-js/types': 0.82.2
       '@zag-js/utils': 0.82.2
 
-  '@zag-js/react@0.82.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@zag-js/react@0.82.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@zag-js/core': 0.82.2
       '@zag-js/store': 0.82.2
       '@zag-js/types': 0.82.2
       proxy-compare: 3.0.1
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   '@zag-js/rect-utils@0.82.2': {}
 
@@ -7702,57 +7708,57 @@ snapshots:
 
   ansis@4.5.0: {}
 
-  antd@5.24.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  antd@5.24.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@ant-design/colors': 7.2.0
-      '@ant-design/cssinjs': 1.23.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@ant-design/cssinjs-utils': 1.1.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@ant-design/cssinjs': 1.23.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      '@ant-design/cssinjs-utils': 1.1.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@ant-design/fast-color': 2.0.6
-      '@ant-design/icons': 5.6.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@ant-design/icons': 5.6.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       '@ant-design/react-slick': 1.1.2(react@19.2.1)
       '@babel/runtime': 7.28.6
-      '@rc-component/color-picker': 2.0.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@rc-component/mutate-observer': 1.1.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@rc-component/qrcode': 1.0.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@rc-component/tour': 1.15.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/color-picker': 2.0.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/mutate-observer': 1.1.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/qrcode': 1.0.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/tour': 1.15.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
       copy-to-clipboard: 3.3.3
       dayjs: 1.11.13
-      rc-cascader: 3.33.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-checkbox: 3.5.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-collapse: 3.9.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-dialog: 9.6.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-drawer: 7.2.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-dropdown: 4.2.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-field-form: 2.7.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-image: 7.11.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-input: 1.7.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-input-number: 9.4.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-mentions: 2.19.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-menu: 9.16.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-notification: 5.6.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-pagination: 5.1.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-picker: 4.11.3(dayjs@1.11.13)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-progress: 4.0.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-rate: 2.13.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-segmented: 2.7.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-select: 14.16.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-slider: 11.1.8(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-steps: 6.0.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-switch: 4.1.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-table: 7.50.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-tabs: 15.5.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-textarea: 1.9.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-tooltip: 6.4.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-tree: 5.13.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-tree-select: 5.27.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-upload: 4.8.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-cascader: 3.33.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-checkbox: 3.5.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-collapse: 3.9.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-dialog: 9.6.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-drawer: 7.2.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-dropdown: 4.2.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-field-form: 2.7.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-image: 7.11.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-input: 1.7.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-input-number: 9.4.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-mentions: 2.19.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-menu: 9.16.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-notification: 5.6.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-pagination: 5.1.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-picker: 4.11.3(dayjs@1.11.13)(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-progress: 4.0.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-rate: 2.13.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-segmented: 2.7.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-select: 14.16.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-slider: 11.1.8(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-steps: 6.0.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-switch: 4.1.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-table: 7.50.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-tabs: 15.5.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-textarea: 1.9.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-tooltip: 6.4.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-tree: 5.13.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-tree-select: 5.27.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-upload: 4.8.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
       scroll-into-view-if-needed: 3.1.0
       throttle-debounce: 5.0.2
     transitivePeerDependencies:
@@ -8550,6 +8556,16 @@ snapshots:
     optionalDependencies:
       esbuild: 0.27.2
 
+  minimizer-webpack-plugin@5.15.0(lightningcss@1.33.0)(webpack@5.113.0(lightningcss@1.33.0)):
+    dependencies:
+      jest-worker: 27.5.1
+      schema-utils: 4.8.6(webpack@5.113.0(lightningcss@1.33.0))
+      terser: 5.51.4
+      webpack: 5.113.0(lightningcss@1.33.0)
+    optionalDependencies:
+      lightningcss: 1.33.0
+    optional: true
+
   minipass@7.1.3: {}
 
   module-details-from-path@1.0.4: {}
@@ -8749,329 +8765,334 @@ snapshots:
 
   queue-microtask@1.2.3: {}
 
-  rc-cascader@3.33.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-cascader@3.33.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-select: 14.16.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-tree: 5.13.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-select: 14.16.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-tree: 5.13.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-checkbox@3.5.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-checkbox@3.5.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-collapse@3.9.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-collapse@3.9.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-dialog@9.6.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-dialog@9.6.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/portal': 1.1.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/portal': 1.1.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-drawer@7.2.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-drawer@7.2.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/portal': 1.1.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/portal': 1.1.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-dropdown@4.2.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-dropdown@4.2.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-field-form@2.7.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-field-form@2.7.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       '@rc-component/async-validator': 5.0.4
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-image@7.11.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-image@7.11.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/portal': 1.1.2(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/portal': 1.1.2(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-dialog: 9.6.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-dialog: 9.6.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-input-number@9.4.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-input-number@9.4.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       '@rc-component/mini-decimal': 1.1.0
       classnames: 2.5.1
-      rc-input: 1.7.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-input: 1.7.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-input@1.7.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-input@1.7.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-mentions@2.19.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-mentions@2.19.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-input: 1.7.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-menu: 9.16.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-textarea: 1.9.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-input: 1.7.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-menu: 9.16.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-textarea: 1.9.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-menu@9.16.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-menu@9.16.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-overflow: 1.4.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-overflow: 1.4.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-motion@2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
-    dependencies:
-      '@babel/runtime': 7.28.6
-      classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
-
-  rc-notification@5.6.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-motion@2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-overflow@1.4.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-notification@5.6.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-pagination@5.1.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-overflow@1.4.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-picker@4.11.3(dayjs@1.11.13)(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-pagination@5.1.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-overflow: 1.4.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
+
+  rc-picker@4.11.3(dayjs@1.11.13)(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      classnames: 2.5.1
+      rc-overflow: 1.4.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      react: 19.2.1
+      react-dom: 19.3.1(react@19.2.1)
     optionalDependencies:
       dayjs: 1.11.13
 
-  rc-progress@4.0.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-progress@4.0.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-rate@2.13.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-rate@2.13.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-resize-observer@1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-resize-observer@1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
       resize-observer-polyfill: 1.5.1
 
-  rc-segmented@2.7.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-segmented@2.7.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-select@14.16.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-select@14.16.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-overflow: 1.4.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-virtual-list: 3.18.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-overflow: 1.4.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-virtual-list: 3.18.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-slider@11.1.8(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
-    dependencies:
-      '@babel/runtime': 7.28.6
-      classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
-
-  rc-steps@6.0.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-slider@11.1.8(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-switch@4.1.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-steps@6.0.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-table@7.50.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
-    dependencies:
-      '@babel/runtime': 7.28.6
-      '@rc-component/context': 1.4.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      classnames: 2.5.1
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-virtual-list: 3.18.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
-
-  rc-tabs@15.5.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-switch@4.1.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-dropdown: 4.2.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-menu: 9.16.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-textarea@1.9.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-table@7.50.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@rc-component/context': 1.4.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      classnames: 2.5.1
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-virtual-list: 3.18.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      react: 19.2.1
+      react-dom: 19.3.1(react@19.2.1)
+
+  rc-tabs@15.5.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-input: 1.7.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-dropdown: 4.2.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-menu: 9.16.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-tooltip@6.4.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
-    dependencies:
-      '@babel/runtime': 7.28.6
-      '@rc-component/trigger': 2.2.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
-
-  rc-tree-select@5.27.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-textarea@1.9.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-select: 14.16.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-tree: 5.13.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-input: 1.7.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-tree@5.13.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-tooltip@6.4.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@rc-component/trigger': 2.2.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      classnames: 2.5.1
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      react: 19.2.1
+      react-dom: 19.3.1(react@19.2.1)
+
+  rc-tree-select@5.27.0(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-motion: 2.9.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-virtual-list: 3.18.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-select: 14.16.6(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-tree: 5.13.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-upload@4.8.1(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-tree@5.13.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-motion: 2.9.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-virtual-list: 3.18.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
-  rc-util@5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-upload@4.8.1(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
+    dependencies:
+      '@babel/runtime': 7.28.6
+      classnames: 2.5.1
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      react: 19.2.1
+      react-dom: 19.3.1(react@19.2.1)
+
+  rc-util@5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
       react-is: 18.3.1
 
-  rc-virtual-list@3.18.5(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  rc-virtual-list@3.18.5(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@babel/runtime': 7.28.6
       classnames: 2.5.1
-      rc-resize-observer: 1.4.3(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      rc-util: 5.44.4(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      rc-resize-observer: 1.4.3(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      rc-util: 5.44.4(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
 
   react-dom@19.2.1(react@19.2.1):
     dependencies:
       react: 19.2.1
       scheduler: 0.27.0
+
+  react-dom@19.3.1(react@19.2.1):
+    dependencies:
+      react: 19.2.1
+      scheduler: 0.28.0
 
   react-dom@19.3.1(react@19.3.1):
     dependencies:
@@ -9117,6 +9138,26 @@ snapshots:
       isbot-fast: 1.2.0
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
+
+  react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+    dependencies:
+      '@brillout/import': 0.2.6
+      '@brillout/json-serializer': 0.5.27
+      '@brillout/picocolors': 1.0.31
+      isbot-fast: 1.2.0
+      react: 19.2.1
+      react-dom: 19.2.1(react@19.2.1)
+    optional: true
+
+  react-streaming@0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
+    dependencies:
+      '@brillout/import': 0.2.6
+      '@brillout/json-serializer': 0.5.27
+      '@brillout/picocolors': 1.0.31
+      isbot-fast: 1.2.0
+      react: 19.2.1
+      react-dom: 19.3.1(react@19.2.1)
+    optional: true
 
   react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -9313,6 +9354,16 @@ snapshots:
     optionalDependencies:
       webpack: 5.113.0(esbuild@0.27.2)
 
+  schema-utils@4.8.6(webpack@5.113.0(lightningcss@1.33.0)):
+    dependencies:
+      '@types/json-schema': 7.0.15
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      ajv-keywords: 5.1.0(ajv@8.20.0)
+    optionalDependencies:
+      webpack: 5.113.0(lightningcss@1.33.0)
+    optional: true
+
   scroll-into-view-if-needed@3.1.0:
     dependencies:
       compute-scroll-into-view: 3.1.1
@@ -9410,7 +9461,7 @@ snapshots:
     dependencies:
       js-tokens: 10.0.2
 
-  styled-components@6.1.16(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  styled-components@6.1.16(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@emotion/is-prop-valid': 1.2.2
       '@emotion/unitless': 0.8.1
@@ -9419,7 +9470,7 @@ snapshots:
       csstype: 3.1.3
       postcss: 8.4.49
       react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
+      react-dom: 19.3.1(react@19.2.1)
       shallowequal: 1.1.0
       stylis: 4.3.2
       tslib: 2.6.2
@@ -9616,7 +9667,7 @@ snapshots:
 
   verkit@0.3.2: {}
 
-  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.19(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)):
+  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
     dependencies:
       '@babel/core': 7.28.5
       '@babel/types': 7.28.5
@@ -9625,7 +9676,7 @@ snapshots:
       '@brillout/picocolors': 1.0.31
       '@brillout/vite-plugin-server-entry': 0.7.24
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
-      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8))
+      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
       '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
       cac: 6.7.14
@@ -9639,10 +9690,49 @@ snapshots:
       sirv: 3.0.2
       source-map-support: 0.5.21
       tinyglobby: 0.2.17
-      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8))
+      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
     optionalDependencies:
       react-streaming: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
+    transitivePeerDependencies:
+      - '@cloudflare/workers-types'
+      - '@hattip/core'
+      - '@types/express'
+      - '@webroute/route'
+      - elysia
+      - fastify
+      - h3
+      - hono
+      - srvx
+      - supports-color
+
+  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
+    dependencies:
+      '@babel/core': 7.28.5
+      '@babel/types': 7.28.5
+      '@brillout/import': 0.2.6
+      '@brillout/json-serializer': 0.5.27
+      '@brillout/picocolors': 1.0.31
+      '@brillout/vite-plugin-server-entry': 0.7.24
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
+      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
+      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
+      cac: 6.7.14
+      convert-route: 2.0.0
+      es-module-lexer: 1.7.0
+      json5: 2.2.3
+      magic-string: 1.4.5
+      picomatch: 4.0.7
+      rolldown: 1.4.0
+      semver: 7.8.6
+      sirv: 3.0.2
+      source-map-support: 0.5.21
+      tinyglobby: 0.2.17
+      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+    optionalDependencies:
+      react-streaming: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -9694,13 +9784,52 @@ snapshots:
       - srvx
       - supports-color
 
-  vite-node@3.2.4(@types/node@24.0.8):
+  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
+    dependencies:
+      '@babel/core': 7.28.5
+      '@babel/types': 7.28.5
+      '@brillout/import': 0.2.6
+      '@brillout/json-serializer': 0.5.27
+      '@brillout/picocolors': 1.0.31
+      '@brillout/vite-plugin-server-entry': 0.7.24
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
+      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
+      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
+      cac: 6.7.14
+      convert-route: 2.0.0
+      es-module-lexer: 1.7.0
+      json5: 2.2.3
+      magic-string: 1.4.5
+      picomatch: 4.0.7
+      rolldown: 1.4.0
+      semver: 7.8.6
+      sirv: 3.0.2
+      source-map-support: 0.5.21
+      tinyglobby: 0.2.17
+      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+    optionalDependencies:
+      react-streaming: 0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
+    transitivePeerDependencies:
+      - '@cloudflare/workers-types'
+      - '@hattip/core'
+      - '@types/express'
+      - '@webroute/route'
+      - elysia
+      - fastify
+      - h3
+      - hono
+      - srvx
+      - supports-color
+
+  vite-node@3.2.4(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4):
     dependencies:
       cac: 6.7.14
       debug: 4.4.1
       es-module-lexer: 1.7.0
       pathe: 2.0.3
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - '@types/node'
       - jiti
@@ -9715,15 +9844,15 @@ snapshots:
       - tsx
       - yaml
 
-  vite-plugin-wrapper@0.1.1(vite@7.3.0(@types/node@24.0.8)):
+  vite-plugin-wrapper@0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
     dependencies:
-      vite: 7.3.0(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
 
   vite-plugin-wrapper@0.1.1(vite@8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4)):
     dependencies:
       vite: 8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4)
 
-  vite@7.3.0(@types/node@24.0.8):
+  vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4):
     dependencies:
       esbuild: 0.27.2
       fdir: 6.5.0(picomatch@4.0.4)
@@ -9734,6 +9863,8 @@ snapshots:
     optionalDependencies:
       '@types/node': 24.0.8
       fsevents: 2.3.3
+      lightningcss: 1.33.0
+      terser: 5.51.4
 
   vite@8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4):
     dependencies:
@@ -9753,11 +9884,11 @@ snapshots:
     optionalDependencies:
       vite: 8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4)
 
-  vitest@3.2.4(@types/node@24.0.8)(jsdom@24.1.3):
+  vitest@3.2.4(@types/node@24.0.8)(jsdom@24.1.3)(lightningcss@1.33.0)(terser@5.51.4):
     dependencies:
       '@types/chai': 5.2.2
       '@vitest/expect': 3.2.4
-      '@vitest/mocker': 3.2.4(vite@7.3.0(@types/node@24.0.8))
+      '@vitest/mocker': 3.2.4(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       '@vitest/pretty-format': 3.2.4
       '@vitest/runner': 3.2.4
       '@vitest/snapshot': 3.2.4
@@ -9775,8 +9906,8 @@ snapshots:
       tinyglobby: 0.2.16
       tinypool: 1.1.1
       tinyrainbow: 2.0.0
-      vite: 7.3.0(@types/node@24.0.8)
-      vite-node: 3.2.4(@types/node@24.0.8)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
+      vite-node: 3.2.4(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.0.8
@@ -9850,6 +9981,43 @@ snapshots:
       - sharp
       - svgo
       - uglify-js
+
+  webpack@5.113.0(lightningcss@1.33.0):
+    dependencies:
+      '@types/estree': 1.0.8
+      '@types/json-schema': 7.0.15
+      '@webassemblyjs/ast': 1.14.1
+      '@webassemblyjs/wasm-edit': 1.14.1
+      '@webassemblyjs/wasm-parser': 1.14.1
+      browserslist: 4.29.6
+      chrome-trace-event: 1.0.4
+      enhanced-resolve: 5.27.2
+      events: 3.3.0
+      graceful-fs: 4.2.12
+      mime-db: 1.54.0
+      minimizer-webpack-plugin: 5.15.0(lightningcss@1.33.0)(webpack@5.113.0(lightningcss@1.33.0))
+      schema-utils: 4.8.6(webpack@5.113.0(lightningcss@1.33.0))
+      tapable: 2.3.6
+      watchpack: 2.6.4
+      webpack-sources: 3.7.1
+    transitivePeerDependencies:
+      - '@minify-html/node'
+      - '@napi-rs/image'
+      - '@swc/core'
+      - '@swc/css'
+      - '@swc/html'
+      - clean-css
+      - cssnano
+      - csso
+      - esbuild
+      - html-minifier-terser
+      - imagemin
+      - lightningcss
+      - postcss
+      - sharp
+      - svgo
+      - uglify-js
+    optional: true
 
   whatwg-encoding@3.1.1:
     dependencies:

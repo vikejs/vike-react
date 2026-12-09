@@ -1,3 +1,20 @@
+## [0.6.34](https://github.com/vikejs/vike-react/compare/vike-react@0.6.33...vike-react@0.6.34) (2026-12-09)
+
+
+### Bug Fixes
+
+* render `<meta charset>` before the assets Vike injects ([#263](https://github.com/vikejs/vike-react/issues/263)) ([817b5d7](https://github.com/vikejs/vike-react/commit/817b5d72f51b49039562a2fa9c3200ec5921bebc))
+
+
+### MINOR BREAKING CHANGES
+
+> [!NOTE]
+> We recommend ignoring `MINOR BREAKING CHANGES` unless this version breaks your app, see [Vike Versioning](https://vike.dev/versioning).
+
+* Update Vike to `0.5.0` or above.
+
+
+
 ## [0.6.33](https://github.com/vikejs/vike-react/compare/vike-react@0.6.32...vike-react@0.6.33) (2026-12-03)
 
 

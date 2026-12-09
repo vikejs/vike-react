@@ -37,7 +37,6 @@ function getPageElement(pageContext: PageContext) {
 
   let renderPromiseResolve!: () => void
   let renderPromiseReject!: (err: unknown) => void
-  // Recorded synchronously, not with renderPromise.then(): if a useEffect() of the page throws, then React calls onUncaughtError() in the same task as renderPromiseResolve() — https://github.com/vikejs/vike-react/pull/262#discussion_r4863183648
   let isRenderPromiseSettled = false
   let renderPromise = new Promise<void>((resolve, reject) => {
     renderPromiseResolve = () => {

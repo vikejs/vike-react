@@ -69,6 +69,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   // https://vike.dev/onRenderClient#abort
   if (pageContext.abortSignal?.aborted) renderPromiseResolve()
   else pageContext.abortSignal?.addEventListener('abort', () => renderPromiseResolve())
+
   await renderPromise
 
   // The user navigated away => skip the page's head and +onAfterRenderClient but keep the hydration's call that testing tools wait for

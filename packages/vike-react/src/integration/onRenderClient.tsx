@@ -17,27 +17,31 @@ import { getBetterErrorLight } from '../utils/getBetterErrorLight.js'
 const globalObject = getGlobalObject<{
   root?: ReactDOM.Root
   onUncaughtErrorLocal?: (err: unknown) => void
-  // The pageContext last given to React
-  pageContextCurrent?: PageContextClient
 }>('onRenderClient.tsx', {})
 
 async function onRenderClient(pageContext: PageContextClient & PageContextInternal) {
-  globalObject.pageContextCurrent = pageContext
   pageContext._headAlreadySet = pageContext.isHydration
 
   // Use case:
   // - Store hydration https://github.com/vikejs/vike-react/issues/110
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
+  // Whether +onRenderClient awaits the rendering of the page: until then, an error rejects +onRenderClient, afterwards it's passed to handleErrorExternal()
+  let isRendering = true
   const { page, renderPromise, renderPromiseReject } = getPageElement(pageContext, () => {
-    // The `finally` below is too late: if a useEffect() of the page throws, then React calls onUncaughtError() in the same task as this callback, before the `finally` runs (a microtask). Step-by-step: https://github.com/vikejs/vike-react/pull/262#discussion_r4863183648
-    delete globalObject.onUncaughtErrorLocal
+    // Not after `await renderPromiseOrAbort`: if a useEffect() of the page throws, then React calls onUncaughtError() in the same task as this callback, before the `await` resumes — https://github.com/vikejs/vike-react/pull/262#discussion_r4863183648
+    isRendering = false
   })
   pageContext.page = page
 
   // Local callback for current page
   globalObject.onUncaughtErrorLocal = (err: unknown) => {
-    renderPromiseReject(err)
+    if (isRendering) {
+      isRendering = false
+      renderPromiseReject(err)
+    } else {
+      handleErrorExternal(err, { pageContext })
+    }
   }
 
   const container = document.getElementById('root')!
@@ -72,15 +76,14 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   const renderPromiseOrAbort = new Promise<void>((resolve, reject) => {
     renderPromise.then(resolve, reject)
     // https://vike.dev/onRenderClient#abort
-    if (pageContext.abortSignal?.aborted) resolve()
-    else pageContext.abortSignal?.addEventListener('abort', () => resolve())
+    const abort = () => {
+      isRendering = false
+      resolve()
+    }
+    if (pageContext.abortSignal?.aborted) abort()
+    else pageContext.abortSignal?.addEventListener('abort', abort)
   })
-
-  try {
-    await renderPromiseOrAbort
-  } finally {
-    delete globalObject.onUncaughtErrorLocal
-  }
+  await renderPromiseOrAbort
 
   // The user navigated away => skip the page's head and +onAfterRenderClient but keep the hydration's call that testing tools wait for
   if (pageContext.abortSignal?.aborted && !pageContext.isHydration) return
@@ -115,9 +118,7 @@ function onUncaughtErrorGlobal(
   // Used by Vike:
   // https://github.com/vikejs/vike/blob/8ce2cbda756892f0ff083256291515b5a45fe319/packages/vike/client/runtime-client-routing/renderPageClientSide.ts#L838-L844
   if (isObject(errorEnhanced)) errorEnhanced.isAlreadyLogged = true
-  if (globalObject.onUncaughtErrorLocal) globalObject.onUncaughtErrorLocal(errorEnhanced)
-  // The page already rendered => let Vike render the error page
-  else handleErrorExternal(errorEnhanced, { pageContext: globalObject.pageContextCurrent! })
+  globalObject.onUncaughtErrorLocal?.(errorEnhanced)
   userOptions?.onUncaughtError?.call(this, errorEnhanced, errorInfo)
 }
 type OnUncaughtError = RootOptions['onUncaughtError']

@@ -16,7 +16,7 @@ import { getBetterErrorLight } from '../utils/getBetterErrorLight.js'
 
 const globalObject = getGlobalObject<{
   root?: ReactDOM.Root
-  onUncaughtErrorLocal?: (err: unknown) => void
+  onUncaughtErrorCurrentPage?: (err: unknown) => void
 }>('onRenderClient.tsx', {})
 
 async function onRenderClient(pageContext: PageContextClient & PageContextInternal) {
@@ -31,7 +31,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   pageContext.page = page
 
   // Local callback for current page
-  globalObject.onUncaughtErrorLocal = (err: unknown) => {
+  globalObject.onUncaughtErrorCurrentPage = (err: unknown) => {
     // The error is either the reject value of +onRenderClient or passed to handleErrorExternal()
     if (isRenderPromisePending()) renderPromiseReject(err)
     else handleErrorExternal(err, { pageContext })
@@ -105,7 +105,7 @@ function onUncaughtErrorGlobal(
   // Used by Vike:
   // https://github.com/vikejs/vike/blob/8ce2cbda756892f0ff083256291515b5a45fe319/packages/vike/client/runtime-client-routing/renderPageClientSide.ts#L838-L844
   if (isObject(errorEnhanced)) errorEnhanced.isAlreadyLogged = true
-  globalObject.onUncaughtErrorLocal?.(errorEnhanced)
+  globalObject.onUncaughtErrorCurrentPage?.(errorEnhanced)
   userOptions?.onUncaughtError?.call(this, errorEnhanced, errorInfo)
 }
 type OnUncaughtError = RootOptions['onUncaughtError']

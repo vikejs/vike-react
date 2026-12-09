@@ -2,6 +2,7 @@
 export { onRenderClient }
 
 import ReactDOM, { type RootOptions } from 'react-dom/client'
+import { handleErrorExternal } from 'vike/client/router'
 import { getHeadSetting } from './getHeadSetting.js'
 import type { PageContextClient } from 'vike/types'
 import { getPageElement } from './getPageElement.js'
@@ -16,6 +17,8 @@ import { getBetterErrorLight } from '../utils/getBetterErrorLight.js'
 const globalObject = getGlobalObject<{
   root?: ReactDOM.Root
   onUncaughtErrorLocal?: (err: unknown) => void
+  // The pageContext last given to React
+  pageContextRendered?: PageContextClient
 }>('onRenderClient.tsx', {})
 
 async function onRenderClient(pageContext: PageContextClient & PageContextInternal) {
@@ -25,8 +28,12 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   // - Store hydration https://github.com/vikejs/vike-react/issues/110
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
-  const { page, renderPromise, renderPromiseReject } = getPageElement(pageContext)
+  const { page, renderPromise, renderPromiseReject } = getPageElement(pageContext, () => {
+    // Not in the `finally` below: React reports an error thrown by a useEffect() of the page before the `finally` runs, while renderPromise is already resolved
+    delete globalObject.onUncaughtErrorLocal
+  })
   pageContext.page = page
+  globalObject.pageContextRendered = pageContext
 
   // Local callback for current page
   globalObject.onUncaughtErrorLocal = (err: unknown) => {
@@ -108,7 +115,9 @@ function onUncaughtErrorGlobal(
   // Used by Vike:
   // https://github.com/vikejs/vike/blob/8ce2cbda756892f0ff083256291515b5a45fe319/packages/vike/client/runtime-client-routing/renderPageClientSide.ts#L838-L844
   if (isObject(errorEnhanced)) errorEnhanced.isAlreadyLogged = true
-  globalObject.onUncaughtErrorLocal?.(errorEnhanced)
+  if (globalObject.onUncaughtErrorLocal) globalObject.onUncaughtErrorLocal(errorEnhanced)
+  // The page already rendered => let Vike render the error page
+  else handleErrorExternal(errorEnhanced, { pageContext: globalObject.pageContextRendered! })
   userOptions?.onUncaughtError?.call(this, errorEnhanced, errorInfo)
 }
 type OnUncaughtError = RootOptions['onUncaughtError']

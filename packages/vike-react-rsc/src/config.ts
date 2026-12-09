@@ -8,16 +8,13 @@ import { vikeReactRscPlugins } from './vite'
 // Users add it with `extends: [vikeReactRsc]`
 const vikeReactRsc: Config = {
   name: 'vike-react-rsc',
-  require: { vike: '>=0.4.271' },
+  require: { vike: '>=0.5.0' },
   // Meets the require of vike-react extensions, e.g. vike-react-query: vike-react-rsc implements vike-react 0.6.31's API
   provide: { 'vike-react': '0.6.31' },
 
   Loading: 'import:vike-react-rsc/__internal/Loading:default',
 
-  onCreatePageContext: [
-    `import:${OWN_SERVER_HOOK}:onCreatePageContext`,
-    'import:vike-react-rsc/__internal/browserHooks:throwLateError',
-  ],
+  onCreatePageContext: `import:${OWN_SERVER_HOOK}:onCreatePageContext`,
   onRenderHtml: `import:${OWN_SERVER_HOOK}:onRenderHtml`,
   onRenderClient: 'import:vike-react-rsc/__internal/browser:onRenderClient',
   middleware: [

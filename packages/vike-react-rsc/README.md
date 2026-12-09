@@ -273,7 +273,7 @@ Boundaries only run in the browser, so to catch a throw on a first load, put a `
 
 ## Requirements and status
 
-- Vite 8, React 19.3.1+, `@vitejs/plugin-rsc` 0.5.39+ and Vike 0.4.271+.
+- Vite 8, React 19.3.1+, `@vitejs/plugin-rsc` 0.5.39+ and Vike 0.5.0+.
   `@vitejs/plugin-rsc` includes `react-server-dom-webpack`: install `react-server-dom-webpack` yourself only to run a newer React than the one it includes.
 - Vike's built-in server, which needs no setup, or your own, e.g. Hono or Express: see [`+server`](https://vike.dev/server).
   [`vike-photon`](https://github.com/vikejs/vike-photon) isn't supported, as it's [deprecated](https://vike.dev/blog/universal-deploy).

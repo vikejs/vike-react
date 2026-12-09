@@ -37,9 +37,16 @@ function getPageElement(pageContext: PageContext) {
 
   let renderPromiseResolve!: () => void
   let renderPromiseReject!: (err: unknown) => void
+  let isRenderPromisePending = true
   let renderPromise = new Promise<void>((resolve, reject) => {
-    renderPromiseResolve = resolve
-    renderPromiseReject = reject
+    renderPromiseResolve = () => {
+      isRenderPromisePending = false
+      resolve()
+    }
+    renderPromiseReject = (err) => {
+      isRenderPromisePending = false
+      reject(err)
+    }
   })
   page = (
     <VikeReactProviderRenderPromise renderPromiseResolve={renderPromiseResolve}>{page}</VikeReactProviderRenderPromise>
@@ -49,7 +56,13 @@ function getPageElement(pageContext: PageContext) {
     page = <React.StrictMode>{page}</React.StrictMode>
   }
 
-  return { page, renderPromise, renderPromiseReject }
+  return {
+    page,
+    renderPromise,
+    renderPromiseResolve,
+    renderPromiseReject,
+    isRenderPromisePending: () => isRenderPromisePending,
+  }
 }
 
 function VikeReactProviderRenderPromise({

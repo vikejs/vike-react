@@ -2,6 +2,7 @@
 export { onRenderClient }
 
 import ReactDOM, { type RootOptions } from 'react-dom/client'
+import { handleErrorExternal } from 'vike/client/router'
 import { getHeadSetting } from './getHeadSetting.js'
 import type { PageContextClient } from 'vike/types'
 import { getPageElement } from './getPageElement.js'
@@ -25,12 +26,15 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   // - Store hydration https://github.com/vikejs/vike-react/issues/110
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
-  const { page, renderPromise, renderPromiseReject } = getPageElement(pageContext)
+  const { page, renderPromise, renderPromiseResolve, renderPromiseReject, isRenderPromisePending } =
+    getPageElement(pageContext)
   pageContext.page = page
 
   // Local callback for current page
   globalObject.onUncaughtErrorLocal = (err: unknown) => {
-    renderPromiseReject(err)
+    // The error is either the reject value of +onRenderClient or passed to handleErrorExternal()
+    if (isRenderPromisePending()) renderPromiseReject(err)
+    else handleErrorExternal(err, { pageContext })
   }
 
   const container = document.getElementById('root')!
@@ -62,18 +66,11 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   }
   pageContext.root = globalObject.root
 
-  const renderPromiseOrAbort = new Promise<void>((resolve, reject) => {
-    renderPromise.then(resolve, reject)
-    // https://vike.dev/onRenderClient#abort
-    if (pageContext.abortSignal?.aborted) resolve()
-    else pageContext.abortSignal?.addEventListener('abort', () => resolve())
-  })
+  // https://vike.dev/onRenderClient#abort
+  if (pageContext.abortSignal?.aborted) renderPromiseResolve()
+  else pageContext.abortSignal?.addEventListener('abort', () => renderPromiseResolve())
 
-  try {
-    await renderPromiseOrAbort
-  } finally {
-    delete globalObject.onUncaughtErrorLocal
-  }
+  await renderPromise
 
   // The user navigated away => skip the page's head and +onAfterRenderClient but keep the hydration's call that testing tools wait for
   if (pageContext.abortSignal?.aborted && !pageContext.isHydration) return

@@ -1,3 +1,12 @@
+## [0.6.35](https://github.com/vikejs/vike-react/compare/vike-react@0.6.34...vike-react@0.6.35) (2026-12-09)
+
+
+### Bug Fixes
+
+* show the error page when a component throws after its page rendered (vikejs/vike[#3726](https://github.com/vikejs/vike-react/issues/3726)) ([#262](https://github.com/vikejs/vike-react/issues/262)) ([4877be1](https://github.com/vikejs/vike-react/commit/4877be124497133f9b95355a9a2d7100631cbd93))
+
+
+
 ## [0.6.34](https://github.com/vikejs/vike-react/compare/vike-react@0.6.33...vike-react@0.6.34) (2026-12-09)
 
 

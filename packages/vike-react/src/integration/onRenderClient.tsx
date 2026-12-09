@@ -49,7 +49,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
       ...hydrateRootOptions,
       // onUncaughtError is the right callback: https://gist.github.com/brillout/b9516e83a7a4517f4dbd0ef50e9dd716
       onUncaughtError(...args) {
-        onUncaughtErrorGlobal.call(this, args, hydrateRootOptions)
+        onUncaughtError.call(this, args, hydrateRootOptions)
       },
     })
   } else {
@@ -58,7 +58,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
       globalObject.root = ReactDOM.createRoot(container, {
         ...createRootOptions,
         onUncaughtError(...args) {
-          onUncaughtErrorGlobal.call(this, args, createRootOptions)
+          onUncaughtError.call(this, args, createRootOptions)
         },
       })
     }
@@ -94,7 +94,7 @@ function applyHead(pageContext: PageContextClient) {
 }
 
 // Global callback, attached once upon hydration.
-function onUncaughtErrorGlobal(
+function onUncaughtError(
   this: unknown,
   args: OnUncaughtErrorArgs,
   userOptions: { onUncaughtError?: OnUncaughtError } | undefined,

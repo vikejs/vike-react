@@ -16,7 +16,7 @@ import { getBetterErrorLight } from '../utils/getBetterErrorLight.js'
 
 const globalObject = getGlobalObject<{
   root?: ReactDOM.Root
-  onUncaughtErrorLocal?: (err: unknown) => void
+  onUncaughtErrorCurrentPage?: (err: unknown) => void
 }>('onRenderClient.tsx', {})
 
 async function onRenderClient(pageContext: PageContextClient & PageContextInternal) {
@@ -30,8 +30,8 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
     getPageElement(pageContext)
   pageContext.page = page
 
-  // Local callback for current page
-  globalObject.onUncaughtErrorLocal = (err: unknown) => {
+  // Callback for current page
+  globalObject.onUncaughtErrorCurrentPage = (err: unknown) => {
     // The error is either the reject value of +onRenderClient or passed to handleErrorExternal()
     if (isRenderPromisePending()) renderPromiseReject(err)
     else handleErrorExternal(err, { pageContext })
@@ -49,7 +49,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
       ...hydrateRootOptions,
       // onUncaughtError is the right callback: https://gist.github.com/brillout/b9516e83a7a4517f4dbd0ef50e9dd716
       onUncaughtError(...args) {
-        onUncaughtErrorGlobal.call(this, args, hydrateRootOptions)
+        onUncaughtError.call(this, args, hydrateRootOptions)
       },
     })
   } else {
@@ -58,7 +58,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
       globalObject.root = ReactDOM.createRoot(container, {
         ...createRootOptions,
         onUncaughtError(...args) {
-          onUncaughtErrorGlobal.call(this, args, createRootOptions)
+          onUncaughtError.call(this, args, createRootOptions)
         },
       })
     }
@@ -94,7 +94,7 @@ function applyHead(pageContext: PageContextClient) {
 }
 
 // Global callback, attached once upon hydration.
-function onUncaughtErrorGlobal(
+function onUncaughtError(
   this: unknown,
   args: OnUncaughtErrorArgs,
   userOptions: { onUncaughtError?: OnUncaughtError } | undefined,
@@ -105,7 +105,7 @@ function onUncaughtErrorGlobal(
   // Used by Vike:
   // https://github.com/vikejs/vike/blob/8ce2cbda756892f0ff083256291515b5a45fe319/packages/vike/client/runtime-client-routing/renderPageClientSide.ts#L838-L844
   if (isObject(errorEnhanced)) errorEnhanced.isAlreadyLogged = true
-  globalObject.onUncaughtErrorLocal?.(errorEnhanced)
+  globalObject.onUncaughtErrorCurrentPage?.(errorEnhanced)
   userOptions?.onUncaughtError?.call(this, errorEnhanced, errorInfo)
 }
 type OnUncaughtError = RootOptions['onUncaughtError']

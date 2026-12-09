@@ -22,6 +22,7 @@ const globalObject = getGlobalObject<{
 }>('onRenderClient.tsx', {})
 
 async function onRenderClient(pageContext: PageContextClient & PageContextInternal) {
+  globalObject.pageContextRendered = pageContext
   pageContext._headAlreadySet = pageContext.isHydration
 
   // Use case:
@@ -33,7 +34,6 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
     delete globalObject.onUncaughtErrorLocal
   })
   pageContext.page = page
-  globalObject.pageContextRendered = pageContext
 
   // Local callback for current page
   globalObject.onUncaughtErrorLocal = (err: unknown) => {

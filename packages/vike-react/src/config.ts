@@ -8,7 +8,7 @@ const config = {
   // @eject-remove start
   name: 'vike-react',
   require: {
-    vike: '>=0.4.271',
+    vike: '>=0.5.0',
   },
 
   Loading: 'import:vike-react/__internal/integration/Loading:default',

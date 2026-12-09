@@ -30,7 +30,7 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
     getPageElement(pageContext)
   pageContext.page = page
 
-  // Local callback for current page
+  // Callback for current page
   globalObject.onUncaughtErrorCurrentPage = (err: unknown) => {
     // The error is either the reject value of +onRenderClient or passed to handleErrorExternal()
     if (isRenderPromisePending()) renderPromiseReject(err)

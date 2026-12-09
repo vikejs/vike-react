@@ -37,14 +37,14 @@ function getPageElement(pageContext: PageContext) {
 
   let renderPromiseResolve!: () => void
   let renderPromiseReject!: (err: unknown) => void
-  let isRenderPromiseSettled = false
+  let isRenderPromisePending = true
   let renderPromise = new Promise<void>((resolve, reject) => {
     renderPromiseResolve = () => {
-      isRenderPromiseSettled = true
+      isRenderPromisePending = false
       resolve()
     }
     renderPromiseReject = (err) => {
-      isRenderPromiseSettled = true
+      isRenderPromisePending = false
       reject(err)
     }
   })
@@ -61,7 +61,7 @@ function getPageElement(pageContext: PageContext) {
     renderPromise,
     renderPromiseResolve,
     renderPromiseReject,
-    isRenderPromiseSettled: () => isRenderPromiseSettled,
+    isRenderPromisePending: () => isRenderPromisePending,
   }
 }
 

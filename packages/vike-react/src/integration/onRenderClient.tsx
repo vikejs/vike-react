@@ -26,14 +26,14 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   // - Store hydration https://github.com/vikejs/vike-react/issues/110
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
-  const { page, renderPromise, renderPromiseResolve, renderPromiseReject, isRenderPromiseSettled } =
+  const { page, renderPromise, renderPromiseResolve, renderPromiseReject, isRenderPromisePending } =
     getPageElement(pageContext)
   pageContext.page = page
 
   // Local callback for current page
   globalObject.onUncaughtErrorLocal = (err: unknown) => {
     // The error is either the reject value of +onRenderClient or passed to handleErrorExternal()
-    if (!isRenderPromiseSettled()) renderPromiseReject(err)
+    if (isRenderPromisePending()) renderPromiseReject(err)
     else handleErrorExternal(err, { pageContext })
   }
 

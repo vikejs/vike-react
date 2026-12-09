@@ -26,22 +26,14 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   // - Store hydration https://github.com/vikejs/vike-react/issues/110
   await callCumulativeHooks(pageContext.config.onBeforeRenderClient, pageContext)
 
-  // Whether +onRenderClient awaits the rendering of the page: until then, an error rejects +onRenderClient, afterwards it's passed to handleErrorExternal()
-  let isRendering = true
-  const { page, renderPromise, renderPromiseReject } = getPageElement(pageContext, () => {
-    // Not after `await renderPromiseOrAbort`: if a useEffect() of the page throws, then React calls onUncaughtError() in the same task as this callback, before the `await` resumes — https://github.com/vikejs/vike-react/pull/262#discussion_r4863183648
-    isRendering = false
-  })
+  const { page, renderPromise, renderPromiseReject, isRenderPromiseSettled } = getPageElement(pageContext)
   pageContext.page = page
 
   // Local callback for current page
   globalObject.onUncaughtErrorLocal = (err: unknown) => {
-    if (isRendering) {
-      isRendering = false
-      renderPromiseReject(err)
-    } else {
-      handleErrorExternal(err, { pageContext })
-    }
+    // The error is either the reject value of +onRenderClient or passed to handleErrorExternal()
+    if (!isRenderPromiseSettled()) renderPromiseReject(err)
+    else handleErrorExternal(err, { pageContext })
   }
 
   const container = document.getElementById('root')!
@@ -76,12 +68,8 @@ async function onRenderClient(pageContext: PageContextClient & PageContextIntern
   const renderPromiseOrAbort = new Promise<void>((resolve, reject) => {
     renderPromise.then(resolve, reject)
     // https://vike.dev/onRenderClient#abort
-    const abort = () => {
-      isRendering = false
-      resolve()
-    }
-    if (pageContext.abortSignal?.aborted) abort()
-    else pageContext.abortSignal?.addEventListener('abort', abort)
+    if (pageContext.abortSignal?.aborted) resolve()
+    else pageContext.abortSignal?.addEventListener('abort', () => resolve())
   })
   await renderPromiseOrAbort
 

@@ -4,7 +4,7 @@ import React, { Suspense, useEffect } from 'react'
 import type { PageContext } from 'vike/types'
 import { VikeReactProviderPageContext } from '../hooks/usePageContext.js'
 
-function getPageElement(pageContext: PageContext, onRendered?: () => void) {
+function getPageElement(pageContext: PageContext) {
   const {
     Page,
     config: { Loading },
@@ -37,12 +37,17 @@ function getPageElement(pageContext: PageContext, onRendered?: () => void) {
 
   let renderPromiseResolve!: () => void
   let renderPromiseReject!: (err: unknown) => void
+  // Recorded synchronously, not with renderPromise.then(): if a useEffect() of the page throws, then React calls onUncaughtError() in the same task as renderPromiseResolve() — https://github.com/vikejs/vike-react/pull/262#discussion_r4863183648
+  let isRenderPromiseSettled = false
   let renderPromise = new Promise<void>((resolve, reject) => {
     renderPromiseResolve = () => {
-      onRendered?.()
+      isRenderPromiseSettled = true
       resolve()
     }
-    renderPromiseReject = reject
+    renderPromiseReject = (err) => {
+      isRenderPromiseSettled = true
+      reject(err)
+    }
   })
   page = (
     <VikeReactProviderRenderPromise renderPromiseResolve={renderPromiseResolve}>{page}</VikeReactProviderRenderPromise>
@@ -52,7 +57,7 @@ function getPageElement(pageContext: PageContext, onRendered?: () => void) {
     page = <React.StrictMode>{page}</React.StrictMode>
   }
 
-  return { page, renderPromise, renderPromiseReject }
+  return { page, renderPromise, renderPromiseReject, isRenderPromiseSettled: () => isRenderPromiseSettled }
 }
 
 function VikeReactProviderRenderPromise({

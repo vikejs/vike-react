@@ -1,0 +1,6 @@
+## 0.0.1 (2026-12-10)
+
+
+### Features
+
+* add vike-react-rsc package ([#261](https://github.com/vikejs/vike-react/issues/261)) ([5214396](https://github.com/vikejs/vike-react/commit/521439632fd3a94eaa26e6ddc99222a0a8524424))

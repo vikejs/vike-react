@@ -63,7 +63,6 @@
       "default": "./dist/components/ClientOnly.js"
     },
     "./__internal/browser": "./dist/__internal/browser.js",
-    "./__internal/browserHooks": "./dist/__internal/browserHooks.client.js",
     "./__internal/ssr": "./dist/__internal/ssr.server.js",
     "./__internal/rsc": "./dist/__internal/rsc.js",
     "./__internal/middleware": "./dist/__internal/middleware.js",
@@ -87,7 +86,7 @@
     "react": ">=19.3.1 <20",
     "react-dom": ">=19.3.1 <20",
     "react-server-dom-webpack": ">=19.3.1 <20",
-    "vike": ">=0.4.271",
+    "vike": ">=0.5.0",
     "vite": ">=8.0.0"
   },
   "peerDependenciesMeta": {

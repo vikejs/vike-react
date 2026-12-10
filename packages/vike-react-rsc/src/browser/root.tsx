@@ -81,11 +81,6 @@ export function remountOnNextShow(): void {
   shared.setRootState = (shown) => shared.reactRoot!.render(getRootElement(shown))
 }
 
-/** The pageContext of what Root shows: Vike's, or a fork of it under an action's answer */
-export function getShownPageContext(): PageContextClient {
-  return shared.shown!.pageContext
-}
-
 // Around Root, not inside it: on hydration, React runs effects twice only under a <StrictMode> at the root
 export function getRootElement(page: Shown): ReactElement {
   return withStrictMode(page.pageContext, <Root page={page} />)

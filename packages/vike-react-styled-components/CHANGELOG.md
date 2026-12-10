@@ -1,3 +1,17 @@
+## [1.0.5](https://github.com/vikejs/vike-react/compare/vike-react-styled-components@1.0.4...vike-react-styled-components@1.0.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* scope `getPageContext()` in `+onAfterRenderClient` to its synchronous code (vikejs/vike[#3759](https://github.com/vikejs/vike-react/issues/3759)) ([#248](https://github.com/vikejs/vike-react/issues/248)) ([63bf285](https://github.com/vikejs/vike-react/commit/63bf2853042c97d7a548c1c3054810d3e7143915))
+
+
+### BREAKING CHANGES
+
+* Update Vike to `0.4.271` or above.
+
+
+
 ## [1.0.4](https://github.com/vikejs/vike-react/compare/vike-react-styled-components@1.0.3...vike-react-styled-components@1.0.4) (2025-12-17)
 
 
@@ -42,6 +56,3 @@
 ### Features
 
 * new extension `vike-react-styled-components` ([#156](https://github.com/vikejs/vike-react/issues/156)) ([d28cd8e](https://github.com/vikejs/vike-react/commit/d28cd8e366a6aa0b5bc861de8c818b9ff5f5cf66))
-
-
-

@@ -1,0 +1,34 @@
+# Fails when:
+# - `fix(some-package):` (or `feat(some-package):`, ...) doesn't match the PR's changes
+# - `fix:` (or `feat:`, ...) while the PR affects multiple packages
+
+# DON'T MODIFY THIS FILE: it's a copy created, updated, and owned by `$ pnpm exec release-me init`
+
+name: Release Lint
+
+on:
+  pull_request:
+    types: [
+        opened,
+        reopened,
+        edited, # When editing the PR's title
+        synchronize # When pushing to the PR: it may now affect other packages
+      ]
+
+permissions:
+  contents: read
+
+jobs:
+  check_pr_title:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+      - uses: actions/checkout@v7
+        with:
+          # Needed to get the PR diff
+          fetch-depth: 2
+      - uses: pnpm/action-setup@v6
+      - run: pnpm install --ignore-scripts
+      - run: pnpm exec release-me workflow-release-lint

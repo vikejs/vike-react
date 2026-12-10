@@ -12,8 +12,8 @@ importers:
         specifier: ^1.9.4
         version: 1.9.4
       '@brillout/release-me':
-        specifier: ^0.5.12
-        version: 0.5.12(conventional-commits-filter@5.0.0)
+        specifier: ^0.5.13
+        version: 0.5.13(conventional-commits-filter@5.0.0)
       '@brillout/test-e2e':
         specifier: ^0.6.20
         version: 0.6.20
@@ -63,7 +63,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-apollo:
-        specifier: 0.1.9
+        specifier: 0.1.10
         version: link:../../packages/vike-react-apollo
       vite:
         specifier: ^7.3.0
@@ -87,14 +87,14 @@ importers:
         specifier: ^19.2.1
         version: 19.2.1(react@19.2.1)
       react-streaming:
-        specifier: ^0.4.19
-        version: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: ^0.4.28
+        version: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../../packages/vike-react
@@ -153,7 +153,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-query:
-        specifier: 0.1.14
+        specifier: 0.1.15
         version: link:../../packages/vike-react-query
       vite:
         specifier: ^7.3.0
@@ -192,7 +192,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-redux:
-        specifier: 0.1.4
+        specifier: 0.1.5
         version: link:../../packages/vike-react-redux
       vite:
         specifier: ^7.3.0
@@ -222,7 +222,7 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4))
       vike-react-rsc:
-        specifier: 0.0.0
+        specifier: 0.0.1
         version: link:../../packages/vike-react-rsc
       vite:
         specifier: ^8.2.0
@@ -267,7 +267,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-sentry:
-        specifier: 0.2.0
+        specifier: 0.2.1
         version: link:../../packages/vike-react-sentry
       vite:
         specifier: ^7.3.0
@@ -303,7 +303,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-zustand:
-        specifier: 0.1.11
+        specifier: 0.1.12
         version: link:../../packages/vike-react-zustand
       vite:
         specifier: ^7.3.0
@@ -315,8 +315,8 @@ importers:
   packages/vike-react:
     dependencies:
       react-streaming:
-        specifier: ^0.4.19
-        version: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: ^0.4.28
+        version: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
     devDependencies:
       '@biomejs/biome':
         specifier: ^1.9.4
@@ -344,7 +344,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vite:
         specifier: ^7.3.0
         version: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
@@ -371,7 +371,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -410,8 +410,8 @@ importers:
         specifier: ^19.2.1
         version: 19.2.1(react@19.2.1)
       react-streaming:
-        specifier: ^0.4.19
-        version: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: ^0.4.28
+        version: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       rimraf:
         specifier: ^5.0.5
         version: 5.0.10
@@ -420,7 +420,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -450,7 +450,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -492,8 +492,8 @@ importers:
         specifier: ^19.2.1
         version: 19.2.1(react@19.2.1)
       react-streaming:
-        specifier: ^0.4.19
-        version: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: ^0.4.28
+        version: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       rimraf:
         specifier: ^5.0.5
         version: 5.0.10
@@ -502,7 +502,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -617,6 +617,9 @@ importers:
       react:
         specifier: ^19.2.0
         version: 19.2.1
+      react-dom:
+        specifier: ^19.2.0
+        version: 19.2.1(react@19.2.1)
       rimraf:
         specifier: ^5.0.5
         version: 5.0.10
@@ -625,7 +628,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -652,7 +655,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -721,8 +724,8 @@ importers:
         specifier: ^19.2.1
         version: 19.2.1(react@19.2.1)
       react-streaming:
-        specifier: ^0.4.19
-        version: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: ^0.4.28
+        version: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       rimraf:
         specifier: ^5.0.5
         version: 5.0.10
@@ -731,7 +734,7 @@ importers:
         version: 7.0.2
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+        version: 0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
       vike-react:
         specifier: 0.6.35
         version: link:../vike-react
@@ -778,7 +781,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-sentry:
-        specifier: 0.2.0
+        specifier: 0.2.1
         version: link:../../packages/vike-react-sentry
       vite:
         specifier: ^7.3.0
@@ -1015,8 +1018,8 @@ packages:
   '@brillout/picocolors@1.0.31':
     resolution: {integrity: sha512-xFCPBefU/AevF8XkwXSd/jIHA0fWw+mZ/gd5x2WOc5ysG7keHnU8m0gwY2Bvq5lvTyjwT4tiyow6fnMoYdmSqw==}
 
-  '@brillout/release-me@0.5.12':
-    resolution: {integrity: sha512-7KOyQ+55xiFG2rtuyA52ZKBamG3D+dGVYPO5soddKJT57AAN3WcNQsstzuUYLu3Ia/EGSRlCdrTt4Pz5JsWUgQ==}
+  '@brillout/release-me@0.5.13':
+    resolution: {integrity: sha512-dwBlftzq7vOEGFh2cEbQ8FSHQGD055ViIFZYUa5as6MFR5oJjT9HuIY1uP1f4jPcorCVAvOhR91kpTJ7mUcAtg==}
     hasBin: true
 
   '@brillout/test-e2e@0.6.20':
@@ -2244,6 +2247,7 @@ packages:
   '@sentry/cli@2.58.6':
     resolution: {integrity: sha512-baBcNPLLfUi9WuL+Tpri9BFaAdvugZIKelC5X0tt0Zdy+K0K+PCVSrnNmwMWU/HyaF/SEv6b6UHnXIdqanBlcg==}
     engines: {node: '>= 10'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/conventions@0.16.0':
@@ -3641,6 +3645,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
@@ -4533,12 +4538,6 @@ packages:
       react-dom: ^19.3.1
       webpack: ^5.59.0
 
-  react-streaming@0.4.19:
-    resolution: {integrity: sha512-7ahdcGA5hGruNsLw6rOihWtfiKYb2NvmAYo0OaVnqiHoX5QfVNL1vgY5HkRJb5pc2Veeju6tmvaYGQ+jhrwwTA==}
-    peerDependencies:
-      react: '>=19'
-      react-dom: '>=19'
-
   react-streaming@0.4.28:
     resolution: {integrity: sha512-cR2oHvxKVJrnCspCoxvUPob1ZbJn1fqQaY85WVMoT0LIQvxKKNFXcy+reVhPwWDqcJuX8Iqw7XmAtYpA0tW7yg==}
     peerDependencies:
@@ -4689,11 +4688,6 @@ packages:
 
   semver@6.3.1:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
-    hasBin: true
-
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
-    engines: {node: '>=10'}
     hasBin: true
 
   semver@7.8.6:
@@ -5606,14 +5600,14 @@ snapshots:
 
   '@brillout/picocolors@1.0.31': {}
 
-  '@brillout/release-me@0.5.12(conventional-commits-filter@5.0.0)':
+  '@brillout/release-me@0.5.13(conventional-commits-filter@5.0.0)':
     dependencies:
-      '@brillout/picocolors': 1.0.30
+      '@brillout/picocolors': 1.0.31
       commander: 11.1.0
       conventional-changelog: 7.0.2(conventional-commits-filter@5.0.0)
       conventional-changelog-angular: 8.0.0
       execa: 5.1.1
-      semver: 7.7.4
+      semver: 7.8.6
     transitivePeerDependencies:
       - conventional-commits-filter
 
@@ -5665,7 +5659,7 @@ snapshots:
     dependencies:
       '@simple-libs/child-process-utils': 1.0.1
       '@simple-libs/stream-utils': 1.1.0
-      semver: 7.7.4
+      semver: 7.8.6
     optionalDependencies:
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.2.0
@@ -7919,7 +7913,7 @@ snapshots:
       conventional-commits-filter: 5.0.0
       handlebars: 4.7.8
       meow: 13.2.0
-      semver: 7.7.4
+      semver: 7.8.6
 
   conventional-changelog@7.0.2(conventional-commits-filter@5.0.0):
     dependencies:
@@ -8594,7 +8588,7 @@ snapshots:
   normalize-package-data@7.0.0:
     dependencies:
       hosted-git-info: 8.1.0
-      semver: 7.7.4
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
 
   normalize-path@3.0.0: {}
@@ -9130,15 +9124,6 @@ snapshots:
       webpack: 5.113.0(esbuild@0.27.2)
       webpack-sources: 3.7.1
 
-  react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
-    dependencies:
-      '@brillout/import': 0.2.6
-      '@brillout/json-serializer': 0.5.25
-      '@brillout/picocolors': 1.0.30
-      isbot-fast: 1.2.0
-      react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
-
   react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@brillout/import': 0.2.6
@@ -9147,7 +9132,6 @@ snapshots:
       isbot-fast: 1.2.0
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
-    optional: true
 
   react-streaming@0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1):
     dependencies:
@@ -9369,8 +9353,6 @@ snapshots:
       compute-scroll-into-view: 3.1.1
 
   semver@6.3.1: {}
-
-  semver@7.7.4: {}
 
   semver@7.8.6: {}
 
@@ -9667,45 +9649,6 @@ snapshots:
 
   verkit@0.3.2: {}
 
-  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
-    dependencies:
-      '@babel/core': 7.28.5
-      '@babel/types': 7.28.5
-      '@brillout/import': 0.2.6
-      '@brillout/json-serializer': 0.5.27
-      '@brillout/picocolors': 1.0.31
-      '@brillout/vite-plugin-server-entry': 0.7.24
-      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
-      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
-      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
-      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
-      cac: 6.7.14
-      convert-route: 2.0.0
-      es-module-lexer: 1.7.0
-      json5: 2.2.3
-      magic-string: 1.4.5
-      picomatch: 4.0.7
-      rolldown: 1.4.0
-      semver: 7.8.6
-      sirv: 3.0.2
-      source-map-support: 0.5.21
-      tinyglobby: 0.2.17
-      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
-    optionalDependencies:
-      react-streaming: 0.4.19(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
-    transitivePeerDependencies:
-      - '@cloudflare/workers-types'
-      - '@hattip/core'
-      - '@types/express'
-      - '@webroute/route'
-      - elysia
-      - fastify
-      - h3
-      - hono
-      - srvx
-      - supports-color
-
   vike@0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
     dependencies:
       '@babel/core': 7.28.5
@@ -9732,6 +9675,45 @@ snapshots:
       vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
     optionalDependencies:
       react-streaming: 0.4.28(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
+    transitivePeerDependencies:
+      - '@cloudflare/workers-types'
+      - '@hattip/core'
+      - '@types/express'
+      - '@webroute/route'
+      - elysia
+      - fastify
+      - h3
+      - hono
+      - srvx
+      - supports-color
+
+  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
+    dependencies:
+      '@babel/core': 7.28.5
+      '@babel/types': 7.28.5
+      '@brillout/import': 0.2.6
+      '@brillout/json-serializer': 0.5.27
+      '@brillout/picocolors': 1.0.31
+      '@brillout/vite-plugin-server-entry': 0.7.24
+      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
+      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
+      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
+      cac: 6.7.14
+      convert-route: 2.0.0
+      es-module-lexer: 1.7.0
+      json5: 2.2.3
+      magic-string: 1.4.5
+      picomatch: 4.0.7
+      rolldown: 1.4.0
+      semver: 7.8.6
+      sirv: 3.0.2
+      source-map-support: 0.5.21
+      tinyglobby: 0.2.17
+      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
+    optionalDependencies:
+      react-streaming: 0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
       vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -9772,45 +9754,6 @@ snapshots:
     optionalDependencies:
       react-streaming: 0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       vite: 8.4.1(@types/node@24.0.8)(esbuild@0.27.2)(terser@5.51.4)
-    transitivePeerDependencies:
-      - '@cloudflare/workers-types'
-      - '@hattip/core'
-      - '@types/express'
-      - '@webroute/route'
-      - elysia
-      - fastify
-      - h3
-      - hono
-      - srvx
-      - supports-color
-
-  vike@0.5.0(hono@4.12.14)(react-streaming@0.4.28(react@19.2.1))(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)):
-    dependencies:
-      '@babel/core': 7.28.5
-      '@babel/types': 7.28.5
-      '@brillout/import': 0.2.6
-      '@brillout/json-serializer': 0.5.27
-      '@brillout/picocolors': 1.0.31
-      '@brillout/vite-plugin-server-entry': 0.7.24
-      '@universal-deploy/store': 0.3.0(srvx@1.0.8)
-      '@universal-deploy/vite': 0.2.3(hono@4.12.14)(srvx@1.0.8)(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
-      '@universal-middleware/core': 0.7.2(hono@4.12.14)(srvx@1.0.8)
-      '@universal-middleware/node': 0.2.9(hono@4.12.14)(srvx@1.0.8)
-      cac: 6.7.14
-      convert-route: 2.0.0
-      es-module-lexer: 1.7.0
-      json5: 2.2.3
-      magic-string: 1.4.5
-      picomatch: 4.0.7
-      rolldown: 1.4.0
-      semver: 7.8.6
-      sirv: 3.0.2
-      source-map-support: 0.5.21
-      tinyglobby: 0.2.17
-      vite-plugin-wrapper: 0.1.1(vite@7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4))
-    optionalDependencies:
-      react-streaming: 0.4.28(react-dom@19.3.1(react@19.2.1))(react@19.2.1)
-      vite: 7.3.0(@types/node@24.0.8)(lightningcss@1.33.0)(terser@5.51.4)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'

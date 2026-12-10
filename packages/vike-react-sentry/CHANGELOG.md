@@ -1,3 +1,12 @@
+## [0.2.1](https://github.com/vikejs/vike-react/compare/vike-react-sentry@0.2.0...vike-react-sentry@0.2.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* omit query parameters from vike.url in Sentry hook traces ([#259](https://github.com/vikejs/vike-react/issues/259)) ([8b06482](https://github.com/vikejs/vike-react/commit/8b064826e4ca619566b5e99c8bba424206f22500))
+
+
+
 # 0.2.0 (2026-11-26)
 
 

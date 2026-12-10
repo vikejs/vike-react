@@ -1,3 +1,7 @@
+## [1.0.5](https://github.com/vikejs/vike-react/compare/vike-react-styled-jsx@1.0.4...vike-react-styled-jsx@1.0.5) (2026-12-10)
+
+
+
 ## [1.0.4](https://github.com/vikejs/vike-react/compare/vike-react-styled-jsx@1.0.3...vike-react-styled-jsx@1.0.4) (2025-12-17)
 
 
@@ -42,6 +46,3 @@
 ### Features
 
 * new extension `vike-react-styled-jsx` ([#158](https://github.com/vikejs/vike-react/issues/158)) ([2f3dab2](https://github.com/vikejs/vike-react/commit/2f3dab29096577da468fe01b046ef0b2b4a1f8c7))
-
-
-

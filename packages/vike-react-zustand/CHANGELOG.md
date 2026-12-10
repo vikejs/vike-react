@@ -1,3 +1,7 @@
+## [0.1.12](https://github.com/vikejs/vike-react/compare/vike-react-zustand@0.1.11...vike-react-zustand@0.1.12) (2026-12-10)
+
+
+
 ## [0.1.11](https://github.com/vikejs/vike-react/compare/vike-react-zustand@0.1.10...vike-react-zustand@0.1.11) (2026-08-14)
 
 
@@ -114,6 +118,3 @@
 
 
 # 0.1.0 (2025-05-20)
-
-
-

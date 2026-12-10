@@ -1,6 +1,6 @@
 {
   "name": "vike-react-rsc",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "repository": "https://github.com/vikejs/vike-react",
   "homepage": "https://github.com/vikejs/vike-react/tree/main/packages/vike-react-rsc#readme",
   "description": "React Server Components for Vike",

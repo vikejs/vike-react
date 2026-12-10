@@ -1,3 +1,7 @@
+## [1.0.5](https://github.com/vikejs/vike-react/compare/vike-react-antd@1.0.4...vike-react-antd@1.0.5) (2026-12-10)
+
+
+
 ## [1.0.4](https://github.com/vikejs/vike-react/compare/vike-react-antd@1.0.3...vike-react-antd@1.0.4) (2025-12-17)
 
 
@@ -42,6 +46,3 @@
 ### Features
 
 * new extension `vike-react-antd` ([636fb8a](https://github.com/vikejs/vike-react/commit/636fb8ad6abfadf485f647cb68ea7f77ede216cf))
-
-
-

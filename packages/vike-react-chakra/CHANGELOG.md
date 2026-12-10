@@ -1,3 +1,7 @@
+## [1.0.5](https://github.com/vikejs/vike-react/compare/vike-react-chakra@1.0.4...vike-react-chakra@1.0.5) (2026-12-10)
+
+
+
 ## [1.0.4](https://github.com/vikejs/vike-react/compare/vike-react-chakra@1.0.3...vike-react-chakra@1.0.4) (2026-10-28)
 
 

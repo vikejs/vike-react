@@ -1,3 +1,7 @@
+## [0.1.5](https://github.com/vikejs/vike-react/compare/vike-react-redux@0.1.4...vike-react-redux@0.1.5) (2026-12-10)
+
+
+
 ## [0.1.4](https://github.com/vikejs/vike-react/compare/vike-react-redux@0.1.3...vike-react-redux@0.1.4) (2026-10-28)
 
 

@@ -1,3 +1,7 @@
+## [0.1.10](https://github.com/vikejs/vike-react/compare/vike-react-apollo@0.1.9...vike-react-apollo@0.1.10) (2026-12-10)
+
+
+
 ## [0.1.9](https://github.com/vikejs/vike-react/compare/vike-react-apollo@0.1.8...vike-react-apollo@0.1.9) (2026-11-13)
 
 

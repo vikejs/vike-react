@@ -1,3 +1,17 @@
+## [0.1.12](https://github.com/vikejs/vike-react/compare/vike-react-zustand@0.1.11...vike-react-zustand@0.1.12) (2026-12-10)
+
+
+### Bug Fixes
+
+* scope `getPageContext()` in `+onAfterRenderClient` to its synchronous code (vikejs/vike[#3759](https://github.com/vikejs/vike-react/issues/3759)) ([#248](https://github.com/vikejs/vike-react/issues/248)) ([63bf285](https://github.com/vikejs/vike-react/commit/63bf2853042c97d7a548c1c3054810d3e7143915))
+
+
+### BREAKING CHANGES
+
+* Update Vike to `0.4.271` or above.
+
+
+
 ## [0.1.11](https://github.com/vikejs/vike-react/compare/vike-react-zustand@0.1.10...vike-react-zustand@0.1.11) (2026-08-14)
 
 
@@ -114,6 +128,3 @@
 
 
 # 0.1.0 (2025-05-20)
-
-
-

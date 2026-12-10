@@ -303,7 +303,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-zustand:
-        specifier: 0.1.11
+        specifier: 0.1.12
         version: link:../../packages/vike-react-zustand
       vite:
         specifier: ^7.3.0

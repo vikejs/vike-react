@@ -153,7 +153,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-query:
-        specifier: 0.1.14
+        specifier: 0.1.15
         version: link:../../packages/vike-react-query
       vite:
         specifier: ^7.3.0

@@ -192,7 +192,7 @@ importers:
         specifier: 0.6.35
         version: link:../../packages/vike-react
       vike-react-redux:
-        specifier: 0.1.4
+        specifier: 0.1.5
         version: link:../../packages/vike-react-redux
       vite:
         specifier: ^7.3.0

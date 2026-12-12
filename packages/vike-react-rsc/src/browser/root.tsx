@@ -87,7 +87,7 @@ export function getRootElement(page: Shown): ReactElement {
 }
 
 /** Hydrates `page`, then shows what show() shows */
-export function Root({ page }: { page: Shown }): ReactElement {
+function Root({ page }: { page: Shown }): ReactElement {
   const [latest, setState] = useState(page)
   // The current page stays on screen until the next one can render, instead of the nearest Loading.layout. Not a
   // transition: React holds back a transition started while an action runs until the action ends, and an action can

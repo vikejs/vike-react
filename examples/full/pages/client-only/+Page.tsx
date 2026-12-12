@@ -2,11 +2,8 @@ export default Page
 
 import React from 'react'
 import { Counter } from '../../components/Counter'
-import { clientOnly } from 'vike-react/clientOnly'
 import { ClientOnly } from 'vike-react/ClientOnly'
 import ClientOnlyComponent from '../../components/ClientOnlyComponent'
-
-const ClientOnlyComponentLazy = clientOnly(() => import('../../components/ClientOnlyComponent'))
 
 function Page() {
   return (
@@ -23,7 +20,6 @@ function Page() {
           <div>This is a test</div>
         </ClientOnly>
       </ul>
-      <ClientOnlyComponentLazy fallback="Loading the ClientOnlyComponent..." />
     </>
   )
 }

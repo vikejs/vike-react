@@ -65,7 +65,8 @@ export function pageContextRequests(): Plugin {
       const pageConfigs = getPageConfigs()
       if (!decisions.get(pageConfigs)?.read.has(file)) return
       const context = getEnvironmentContext(environment)
-      getModule(context, file, read)
+      // The file as the editor saved it: the decision below reads it
+      void getModule(context, file, read)
       if (await decideRequests(pageConfigs, context)) reloadPageConfigs(environment)
     },
   }

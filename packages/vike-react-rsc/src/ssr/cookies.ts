@@ -35,7 +35,7 @@ export function createCookies(pageContext: PageContextServer): Cookies {
     // Also those set before a `throw render()`: Vike keeps them on the pageContexts it aborted
     for (const { headersResponse } of [...pageContext.pageContextsAborted, pageContext]) {
       for (const setCookie of headersResponse?.getSetCookie() ?? []) {
-        const [name, value] = splitPair(setCookie.split(';', 1)[0])
+        const [name, value] = splitPair(setCookie.split(';', 1)[0]!)
         if (/;\s*max-age=0\s*(;|$)/i.test(setCookie)) all.delete(name)
         else all.set(name, value)
       }
@@ -92,7 +92,7 @@ function serialize(name: string, value: string, options: CookieOptions): string 
   if (options.expires) setCookie += `; Expires=${options.expires.toUTCString()}`
   if (options.httpOnly) setCookie += '; HttpOnly'
   if (options.secure) setCookie += '; Secure'
-  if (options.sameSite) setCookie += `; SameSite=${options.sameSite[0].toUpperCase()}${options.sameSite.slice(1)}`
+  if (options.sameSite) setCookie += `; SameSite=${options.sameSite[0]!.toUpperCase()}${options.sameSite.slice(1)}`
   if (options.partitioned) setCookie += '; Partitioned'
   return setCookie
 }

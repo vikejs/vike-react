@@ -21,7 +21,7 @@ export function clientReferenceDeps(): Plugin {
       // Before @cloudflare/vite-plugin's, whose configureServer starts the client env: the hooks below read what this one sets
       order: 'pre',
       handler(server) {
-        const client = server.environments.client!
+        const client = server.environments.client
         let resolveFirstRender!: () => void
         const firstRender = new Promise<void>((resolve) => (resolveFirstRender = resolve))
         servers.set(server.config, {

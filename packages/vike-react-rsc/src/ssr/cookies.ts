@@ -1,7 +1,7 @@
 import type { PageContextServer } from 'vike/types'
 import { isRenderingServerComponents } from '../rsc/scope'
 
-export type CookieOptions = {
+type CookieOptions = {
   path?: string
   domain?: string
   /** In seconds */

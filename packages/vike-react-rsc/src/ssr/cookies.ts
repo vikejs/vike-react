@@ -36,7 +36,7 @@ export function createCookies(pageContext: PageContextServer): Cookies {
     for (const { headersResponse } of [...pageContext.pageContextsAborted, pageContext]) {
       for (const setCookie of headersResponse?.getSetCookie() ?? []) {
         const [name, value] = splitPair(setCookie.split(';', 1)[0])
-        if (/;\s*max-age=0\s*(;|$)/i.test(setCookie)) all.delete(name)
+        if (isExpired(setCookie)) all.delete(name)
         else all.set(name, value)
       }
     }
@@ -82,6 +82,21 @@ function decode(value: string): string {
   } catch {
     return value
   }
+}
+
+// As a browser decides it: the last valid Max-Age, else the last valid Expires
+function isExpired(setCookie: string): boolean {
+  let maxAge: number | undefined
+  let expires: number | undefined
+  for (const attribute of setCookie.split(';').slice(1)) {
+    const value = attribute.slice(attribute.indexOf('=') + 1).trim()
+    if (/^\s*max-age\s*=/i.test(attribute) && /^-?\d+$/.test(value)) maxAge = Number(value)
+    if (/^\s*expires\s*=/i.test(attribute)) {
+      const date = Date.parse(value)
+      if (!Number.isNaN(date)) expires = date
+    }
+  }
+  return maxAge !== undefined ? maxAge <= 0 : expires !== undefined && expires <= Date.now()
 }
 
 function serialize(name: string, value: string, options: CookieOptions): string {

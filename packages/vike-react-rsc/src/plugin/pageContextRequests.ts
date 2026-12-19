@@ -1,6 +1,6 @@
 import type { DevEnvironment, Plugin } from 'vite'
 import { isClientDefault } from './componentConfigs'
-import { getFile } from './parse'
+import { getFile, isModuleFile } from './parse'
 import {
   decideIsServerComponent,
   getEnvironmentContext,
@@ -63,9 +63,10 @@ export function pageContextRequests(): Plugin {
       const { environment } = this
       if (type === 'delete' || environment.name !== 'client') return
       const pageConfigs = getPageConfigs()
-      if (!decisions.get(pageConfigs)?.read.has(file)) return
+      const decision = decisions.get(pageConfigs)
+      if (!decision || (!(type === 'create' && isModuleFile(file)) && !decision.read.has(file))) return
       const context = getEnvironmentContext(environment)
-      getModule(context, file, read)
+      if (decision.read.has(file)) getModule(context, file, read)
       if (await decideRequests(pageConfigs, context)) reloadPageConfigs(environment)
     },
   }

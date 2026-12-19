@@ -56,7 +56,7 @@ export function placement(): Plugin[] {
       for (const [component, { isServerComponent, serverComponentImport, read: files }] of decided) {
         if (!isCreated && !files.has(file)) continue
         // The file as the editor saved it, read once: read() waits for the content of a file that the editor empties first
-        if (files.has(file)) getModule(context, file, read)
+        if (files.has(file)) void getModule(context, file, read)
         const { directives } = await getModule(context, component)
         const decision = await decideIsServerComponent(
           component,

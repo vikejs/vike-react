@@ -91,7 +91,7 @@ export async function runAction(pageContext: PageContext, input: ActionCallInput
 // reads it. A reader that stops early, e.g. because the client left, aborts the render.
 function renderOnRead<Payload>(scope: Scope, getPayload: () => Payload): ReadableStream<Uint8Array> {
   const stopped = new AbortController()
-  let chunks: AsyncIterator<Uint8Array> | undefined
+  let chunks: ReadableStreamAsyncIterator<Uint8Array> | undefined
   const render = () =>
     runInScope(scope, () =>
       renderToReadableStream(getPayload(), {

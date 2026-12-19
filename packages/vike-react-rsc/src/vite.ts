@@ -60,7 +60,7 @@ export function vikeReactRscPlugins(): Plugin[] {
         }
       },
       // The plugins below resolve imports as the browser does
-      configureServer: (server) => setBrowserEnvironment(server.environments.client!),
+      configureServer: (server) => setBrowserEnvironment(server.environments.client),
       // Before plugin-rsc's, which builds the envs
       buildApp: { order: 'pre', handler: async (builder) => setBrowserEnvironment(builder.environments.client!) },
     },

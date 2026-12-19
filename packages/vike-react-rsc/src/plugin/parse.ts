@@ -47,7 +47,7 @@ export function getImportSources(program: ESTree.Program): string[] {
       statement.type === 'ImportDeclaration' ||
       statement.type === 'ExportNamedDeclaration' ||
       statement.type === 'ExportAllDeclaration'
-    return isImport && statement.source ? [String(statement.source.value)] : []
+    return isImport && statement.source ? [statement.source.value] : []
   })
 }
 

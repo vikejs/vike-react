@@ -191,7 +191,6 @@ async function getActionForm(
   if (request.headers.get('sec-fetch-mode') !== 'navigate') return notAnActionForm
   const contentType = request.headers.get('content-type')
   if (!contentType?.startsWith('multipart/form-data')) return notAnActionForm
-  // Under @vikejs/express, the next handler gets an empty body if this reads more than 1 MiB of it, the default limit
   const length = request.headers.get('content-length')
   if (length === null || Number(length) > limit) {
     return (await startsWithActionField(request.clone(), contentType)) ? { kind: 'tooLarge' } : notAnActionForm

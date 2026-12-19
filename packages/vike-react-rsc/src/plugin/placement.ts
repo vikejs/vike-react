@@ -1,9 +1,9 @@
 import { transformModuleExportEffect } from '@vitejs/plugin-rsc/transforms'
 import path from 'node:path'
-import type { ESTree, Plugin } from 'vite'
+import type { DevEnvironment, ESTree, Plugin } from 'vite'
 import type { ServerComponentFlags } from '../serverComponentFlags'
 import { getComponentConfigs, isClientDefault, type Part } from './componentConfigs'
-import { getDirectives, getFile, getFileName, parse } from './parse'
+import { getDirectives, getFile, getFileName, isModuleFile, parse } from './parse'
 import { decideIsServerComponent, getEnvironmentContext, getModule, type Decision } from './serverComponentImports'
 
 /** A file runs where the file that imports it runs, and a Page, Layout, Wrapper or Loading's `layout` where `components` says, unless
@@ -52,10 +52,11 @@ export function placement(): Plugin[] {
       const components = await getComponentConfigs(context)
       // Each Page, Layout, Wrapper or Loading that read the file to decide where it runs, the file itself included
       const changed: string[] = []
-      for (const [component, { isServerComponent, read: files }] of decided) {
-        if (!files.has(file)) continue
+      const isCreated = type === 'create' && isModuleFile(file)
+      for (const [component, { isServerComponent, serverComponentImport, read: files }] of decided) {
+        if (!isCreated && !files.has(file)) continue
         // The file as the editor saved it, read once: read() waits for the content of a file that the editor empties first
-        void getModule(context, file, read)
+        if (files.has(file)) void getModule(context, file, read)
         const { directives } = await getModule(context, component)
         const decision = await decideIsServerComponent(
           component,
@@ -64,14 +65,19 @@ export function placement(): Plugin[] {
           isClientDefault(),
           context,
         )
-        if (decision.isServerComponent !== isServerComponent) changed.push(component)
+        if (decision.isServerComponent !== isServerComponent) {
+          changed.push(component)
+          continue
+        }
+        // The edit can change the files it reads, and the server component that its stub and its tag name
+        decided.set(component, decision)
+        if (decision.serverComponentImport?.at(-1) !== serverComponentImport?.at(-1)) invalidate(environment, component)
       }
       if (changed.length > 0) {
         // The env loads the file as another kind of module, e.g. a stub instead of a client component: it starts over
         for (const component of changed) {
           decided.delete(component)
-          for (const mod of environment.moduleGraph.getModulesByFile(component) ?? [])
-            environment.moduleGraph.invalidateModule(mod)
+          invalidate(environment, component)
         }
         environment.hot.send({ type: 'full-reload', triggeredBy: file })
         return []
@@ -98,6 +104,11 @@ export function placement(): Plugin[] {
     },
   }
   return [decide, tag]
+}
+
+// The env transforms the file again when it next loads it
+function invalidate(environment: DevEnvironment, file: string) {
+  for (const mod of environment.moduleGraph.getModulesByFile(file) ?? []) environment.moduleGraph.invalidateModule(mod)
 }
 
 function getServerComponentFlags(id: string, { serverComponentImport }: Decision, root: string): ServerComponentFlags {
